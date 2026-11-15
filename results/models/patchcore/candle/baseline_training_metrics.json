@@ -1,0 +1,10 @@
+{
+    "experiment": "E1_PatchCore_Baseline",
+    "category": "candle",
+    "training_images": 720,
+    "candidate_patches": 46080,
+    "memory_bank_size": 2048,
+    "training_time_seconds": 23.04,
+    "peak_gpu_memory_mb": 750.97,
+    "device": "cuda"
+}

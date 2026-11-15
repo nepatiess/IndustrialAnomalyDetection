@@ -1,0 +1,13 @@
+model,condition,image_auroc,normal_mean,synthetic_mean
+Baseline,original,1.0,56.0966,74.75
+Baseline,brightness_07,1.0,56.7103,75.4716
+Baseline,brightness_13,1.0,56.4622,77.5301
+Baseline,contrast_08,1.0,56.3807,73.7921
+Baseline,contrast_12,1.0,56.3435,75.9605
+Baseline,local_shadow,1.0,59.0562,75.9018
+Lighting,original,1.0,55.2862,74.6362
+Lighting,brightness_07,1.0,55.5026,74.7676
+Lighting,brightness_13,1.0,54.9877,76.519
+Lighting,contrast_08,1.0,55.3952,73.293
+Lighting,contrast_12,1.0,55.5545,75.6576
+Lighting,local_shadow,1.0,55.6093,74.5236
