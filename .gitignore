@@ -33,5 +33,6 @@ Thumbs.db
 .vs/
 .vscode/
 
-# Large generated files
-results/visualizations/
+# Generated visualizations
+results/visualizations/*
+!results/visualizations/final/

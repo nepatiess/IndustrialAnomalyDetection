@@ -1,0 +1,10 @@
+Category,Model,Image AUROC,Pixel AUROC,Average Precision
+Candle,PatchCore Baseline,0.8543,0.9685,0.8729
+Candle,PatchCore Lighting,0.8389,0.9754,0.85
+Candle,PaDiM,0.8644,0.9803,0.8306
+Capsules,PatchCore Baseline,0.7,0.9615,0.8332
+Capsules,PatchCore Lighting,0.6268,0.9459,0.7776
+Capsules,PaDiM,0.6282,0.9153,0.7595
+PCB1,PatchCore Baseline,0.8422,0.9789,0.8266
+PCB1,PatchCore Lighting,0.7968,0.9798,0.8039
+PCB1,PaDiM,0.8159,0.9854,0.7806

@@ -1,0 +1,9 @@
+{
+    "category": "candle",
+    "model": "PaDiM",
+    "training_images": 720,
+    "training_seconds": 12.55175009999948,
+    "peak_gpu_memory_mb": 2267.65087890625,
+    "n_features": 100,
+    "image_size": 256
+}

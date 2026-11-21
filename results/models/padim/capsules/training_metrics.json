@@ -1,0 +1,9 @@
+{
+    "category": "capsules",
+    "model": "PaDiM",
+    "training_images": 433,
+    "training_seconds": 7.98287640000126,
+    "peak_gpu_memory_mb": 1487.0185546875,
+    "n_features": 100,
+    "image_size": 256
+}

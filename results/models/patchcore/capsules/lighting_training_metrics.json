@@ -1,0 +1,19 @@
+{
+    "experiment": "E2_PatchCore_Lighting",
+    "category": "capsules",
+    "training_images": 433,
+    "candidate_patches": 27712,
+    "memory_bank_size": 2048,
+    "original_patches_per_image": 32,
+    "augmented_patches_per_image": 32,
+    "lighting_transforms": [
+        "brightness_07",
+        "brightness_13",
+        "contrast_08",
+        "contrast_12",
+        "local_shadow"
+    ],
+    "training_time_seconds": 17.97,
+    "peak_gpu_memory_mb": 499.53,
+    "device": "cuda"
+}

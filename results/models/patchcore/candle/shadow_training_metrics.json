@@ -1,0 +1,12 @@
+{
+  "model": "patchcore_shadow",
+  "category": "candle",
+  "seed": 42,
+  "train_images": 720,
+  "candidate_patches": 46080,
+  "memory_bank_size": 2048,
+  "embedding_dimension": 1536,
+  "training_seconds": 34.55,
+  "peak_gpu_memory_mb": 645.15,
+  "augmentation": "shadow"
+}

@@ -3,6 +3,7 @@ from pathlib import Path
 import json
 import random
 import time
+import argparse
 
 import numpy as np
 import torch
@@ -15,14 +16,25 @@ from anomalib.models import Patchcore
 
 ROOT = Path(__file__).resolve().parents[1]
 
+parser = argparse.ArgumentParser()
+
+parser.add_argument(
+    "--category",
+    type=str,
+    choices=["candle", "capsules", "pcb1"],
+    default="candle"
+)
+
+args = parser.parse_args()
+
+CATEGORY = args.category
+
 TRAIN_DIR = (
-    ROOT / "datasets" / "prepared"
-    / "candle" / "train" / "good"
+    ROOT / "datasets" / "prepared" / CATEGORY / "train" / "good"
 )
 
 OUTPUT_DIR = (
-    ROOT / "results" / "models"
-    / "patchcore" / "candle"
+    ROOT / "results" / "models" / "patchcore" / CATEGORY
 )
 
 IMAGE_SIZE = 256
@@ -153,10 +165,9 @@ def main():
 
     dataset = LightingImageDataset(TRAIN_DIR)
 
-    if len(dataset) != 720:
+    if len(dataset) == 0:
         raise RuntimeError(
-            f"720 egitim goruntusu bekleniyordu, "
-            f"{len(dataset)} bulundu."
+        f"Egitim goruntusu bulunamadi: {TRAIN_DIR}"
         )
 
     loader = DataLoader(
@@ -304,7 +315,7 @@ def main():
 
     metrics = {
         "experiment": "E2_PatchCore_Lighting",
-        "category": "candle",
+        "category": CATEGORY,
         "training_images": len(dataset),
         "candidate_patches": len(candidates),
         "memory_bank_size": len(memory_bank),

@@ -1,0 +1,4 @@
+model,category,seed,train_images,candidate_patches,memory_bank_size,embedding_dimension,training_seconds,peak_gpu_memory_mb,augmentation
+patchcore_brightness,candle,42,720,46080,2048,1536,30.52,637.02,brightness
+patchcore_contrast,candle,42,720,46080,2048,1536,29.43,645.15,contrast
+patchcore_shadow,candle,42,720,46080,2048,1536,34.55,645.15,shadow

@@ -1,0 +1,2 @@
+category,model,sample_count,image_auroc,average_precision,pixel_auroc
+pcb1,padim,200,0.8159,0.7806212163360677,0.9853839575300779

@@ -1,0 +1,9 @@
+{
+    "category": "pcb1",
+    "model": "PaDiM",
+    "training_images": 723,
+    "training_seconds": 12.970458799998596,
+    "peak_gpu_memory_mb": 2272.58837890625,
+    "n_features": 100,
+    "image_size": 256
+}

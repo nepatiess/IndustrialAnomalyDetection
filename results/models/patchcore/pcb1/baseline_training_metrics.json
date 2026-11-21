@@ -1,0 +1,10 @@
+{
+    "experiment": "E1_PatchCore_Baseline",
+    "category": "pcb1",
+    "training_images": 723,
+    "candidate_patches": 46272,
+    "memory_bank_size": 2048,
+    "training_time_seconds": 22.02,
+    "peak_gpu_memory_mb": 755.36,
+    "device": "cuda"
+}
