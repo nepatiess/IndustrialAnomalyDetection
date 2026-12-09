@@ -1,191 +1,274 @@
-# Industrial Anomaly Detection Under Lighting Variations
+# IndustrialAnomalyDetection
 
-Industrial anomaly detection using PatchCore and PaDiM on the VisA dataset, with a focus on evaluating the effects of lighting augmentation on anomaly detection performance.
+Endüstriyel görüntülerde derin öğrenme tabanlı anomali tespiti, kusur lokalizasyonu ve aydınlatma dayanıklılığı analizi.
 
-## Project Overview
+## Projenin Amacı
 
-This project investigates whether introducing lighting diversity into normal training images improves industrial anomaly detection.
+Bu proje, endüstriyel kalite kontrol süreçlerinde normal ve kusurlu ürünlerin otomatik olarak ayırt edilmesini amaçlamaktadır. Farklı anomali tespit yöntemleri karşılaştırılarak aydınlatma değişikliklerinin model performansı üzerindeki etkileri incelenmiştir.
 
-The study compares a standard PatchCore model, a lighting-augmented PatchCore model, and PaDiM across three industrial object categories.
+## Araştırma Sorusu
 
-The evaluation includes image-level anomaly detection, pixel-level anomaly localization, synthetic lighting experiments, and real VisA test images.
+PatchCore modelinin özellik belleğine aydınlatma çeşitliliği kazandırılması, endüstriyel anomali tespit performansını ve farklı aydınlatma koşullarına karşı dayanıklılığını nasıl etkiler?
 
-## Dataset
+## Özgün Katkı
 
-**Dataset:** VisA (Visual Anomaly Dataset)
+- Aydınlatma çeşitliliği içeren PatchCore özellik belleği.
+- Eşit bellek kapasitesi altında kontrollü model karşılaştırmaları.
+- Parlaklık, kontrast ve bölgesel gölge dönüşümlerinin ayrı ayrı incelenmesi.
+- Üç farklı rastgelelik tohumu ile kararlılık analizi.
+- Sentetik kusurlar üzerinde şiddet ve lokalizasyon analizleri.
+- Alternatif bölgesel ve parçalı görüntü işleme yaklaşımları.
+- İnteraktif model karşılaştırma ve anomali tespit uygulaması.
 
-**Selected categories:**
-- Candle
-- Capsules
-- PCB1
+## Veri Kümesi
 
-A fixed train/validation/test split was used with random seed 42.
+Projede Visual Anomaly (VisA) veri kümesinin üç kategorisi kullanılmıştır.
 
-| Category | Train (Normal) | Validation (Normal) | Test (Normal) | Test (Anomaly) |
+| Kategori | Eğitim | Doğrulama | Normal test | Kusurlu test |
 |---|---:|---:|---:|---:|
 | Candle | 720 | 180 | 100 | 100 |
 | Capsules | 433 | 109 | 60 | 100 |
 | PCB1 | 723 | 181 | 100 | 100 |
+| Toplam | 1876 | 470 | 260 | 300 |
 
-The dataset is not included in this repository.
+Eğitim ve doğrulama kümeleri normal görüntülerden oluşmaktadır. Resmî test ayrımı korunmuştur.
 
-## Methods
+Veri kümesi: https://github.com/amazon-science/spot-diff
 
-### 1. PatchCore Baseline
+## Kullanılan Modeller
 
-- Backbone: WideResNet50-2
-- Feature layers: layer2, layer3
-- Input resolution: 256 × 256
-- Candidate patch sampling
-- KCenterGreedy coreset selection
-- Memory bank size: 2048
+| Model | Açıklama |
+|---|---|
+| PatchCore Baseline | Standart özellik belleği |
+| Lighting PatchCore | Aydınlatma çeşitliliği içeren özellik belleği |
+| PaDiM | İstatistiksel özellik dağılımı tabanlı yöntem |
+| Brightness PatchCore | Parlaklık dönüşümü |
+| Contrast PatchCore | Kontrast dönüşümü |
+| Shadow PatchCore | Bölgesel gölge dönüşümü |
+| Bank8192 PatchCore | Genişletilmiş bellek kapasitesi |
+| Resolution384 PatchCore | Yüksek çözünürlüklü giriş |
+| Resolution384 Patch256 | Artırılmış özellik örnekleme sayısı |
+| Regional PatchCore | Bölgesel özellik örnekleme |
+| Tiled PatchCore | Görüntünün örtüşen parçalara ayrılması |
+| EfficientAD | Alternatif öğrenci-öğretmen mimarisi |
 
-### 2. Lighting-Augmented PatchCore
+## Deneysel Çalışmalar
 
-The lighting-augmented model uses the same PatchCore architecture while introducing lighting variations during training.
+- 34 model konfigürasyonu
+- 24 kontrollü deney konfigürasyonu
+- 10 keşifsel deney konfigürasyonu
+- 560 benzersiz gerçek test görüntüsü
+- 6320 gerçek test tahmini
+- 3400 zamanlanmış performans ölçümü
+- 24 ayrıntılı hata analizi örneği
 
-The objective is to investigate whether lighting diversity improves anomaly detection performance.
+### Kontrollü Deney Sonuçları
 
-### 3. PaDiM
+Üç farklı rastgelelik tohumu üzerinden hesaplanan ortalama görüntü düzeyi AUROC ve F1 değerleri:
 
-PaDiM is included as an alternative anomaly detection method.
+| Kategori | Baseline AUROC | Lighting AUROC | Baseline F1 | Lighting F1 |
+|---|---:|---:|---:|---:|
+| Candle | %81,32 | %81,57 | %58,28 | %62,29 |
+| Capsules | %67,56 | %68,83 | %41,11 | %49,50 |
+| PCB1 | %81,13 | %74,52 | %40,53 | %39,44 |
 
-- Backbone: ResNet18
-- Feature layers: layer1, layer2, layer3
-- Selected features: 100
-- Input resolution: 256 × 256
+Aydınlatma çeşitliliğinin etkisinin kategoriye bağlı olduğu görülmüştür. Candle ve Capsules kategorilerinde ortalama F1 değerleri artarken PCB1 kategorisinde aynı iyileşme elde edilememiştir.
 
-PaDiM models were trained separately for all three categories.
+### Değerlendirme Metrikleri
 
-## Experiments
+- Image-level AUROC
+- Pixel-level AUROC
+- Average Precision
+- Accuracy
+- Balanced Accuracy
+- Precision
+- Recall
+- F1-Score
+- False Positive Rate
+- Confusion Matrix
+- Inference Time
+- FPS
+- GPU Memory Usage
+- Model Size
 
-The project includes:
+Nihai sonuç dosyaları:
 
-- PatchCore baseline training
-- Lighting-augmented PatchCore training
-- PaDiM training
-- Brightness, contrast, and shadow ablation experiments
-- Synthetic anomaly validation
-- Lighting robustness evaluation
-- Fixed-threshold evaluation
-- Real VisA test evaluation
-- Anomaly localization analysis
-- Visualization of 20 selected detection cases
+- `results/controlled_experiment/final/final_test_summary.csv`
+- `results/controlled_experiment/final/final_benchmark_summary.csv`
 
-## Real VisA Test Results
+## Uygulama
 
-### Image-Level AUROC
+Streamlit tabanlı kullanıcı arayüzü altı bölümden oluşmaktadır:
 
-| Category | PatchCore Baseline | PatchCore Lighting | PaDiM |
-|---|---:|---:|---:|
-| Candle | 0.8543 | 0.8389 | **0.8644** |
-| Capsules | **0.7000** | 0.6268 | 0.6282 |
-| PCB1 | **0.8422** | 0.7968 | 0.8159 |
+1. Anomali Tespiti
+2. Model Karşılaştırması
+3. Deneysel Sonuçlar
+4. Performans Analizi
+5. Hata Analizi
+6. Proje Bilgileri
 
-### Pixel-Level AUROC
+Uygulama görüntü yükleme, model seçimi, anomali skoru hesaplama, kusur ısı haritası oluşturma ve deney sonuçlarını karşılaştırma özelliklerini sunmaktadır.
 
-| Category | PatchCore Baseline | PatchCore Lighting | PaDiM |
-|---|---:|---:|---:|
-| Candle | 0.9685 | 0.9754 | **0.9803** |
-| Capsules | **0.9615** | 0.9459 | 0.9153 |
-| PCB1 | 0.9789 | 0.9798 | **0.9854** |
+## Kullanılan Teknolojiler
 
-### Average Precision (Image-Level)
+- Python 3.12.7
+- PyTorch 2.14.1
+- Torchvision
+- Anomalib 2.7.0
+- Streamlit 1.67.0
+- OpenCV
+- NumPy
+- Pandas
+- Scikit-learn
+- Matplotlib
+- Segment Anything
+- CUDA
 
-| Category | PatchCore Baseline | PatchCore Lighting | PaDiM |
-|---|---:|---:|---:|
-| Candle | **0.8729** | 0.8500 | 0.8306 |
-| Capsules | **0.8332** | 0.7776 | 0.7595 |
-| PCB1 | **0.8266** | 0.8039 | 0.7806 |
+## Geliştirme Ortamı
 
-## Key Findings
+| Donanım / Yazılım | Özellik |
+|---|---|
+| İşletim sistemi | Windows 10 |
+| İşlemci | Intel Core i7-11800H |
+| RAM | 16 GB |
+| GPU | NVIDIA GeForce RTX 3060 Laptop GPU |
+| VRAM | 6 GB |
+| PyTorch CUDA sürümü | 12.6 |
+| cuDNN | 9.10.2 |
 
-- Lighting augmentation did not improve image-level AUROC on the original VisA test images in any of the three categories.
-- PaDiM achieved the highest image-level AUROC for Candle.
-- PatchCore Baseline achieved the highest image-level AUROC for Capsules and PCB1.
-- PaDiM achieved the highest pixel-level AUROC for Candle and PCB1.
-- The results indicate that the effectiveness of lighting augmentation depends on the evaluation conditions and performance metric.
+Ayrıntılı ortam bilgileri `environment/` klasöründe bulunmaktadır.
 
-These findings are specific to the evaluated configurations and dataset splits.
+## Kurulum
 
-## Visualizations
+### 1. GitHub deposunu klonlayın
 
-The repository includes final experimental figures in `results/visualizations/final/`.
+```powershell
+git clone https://github.com/nepatiess/IndustrialAnomalyDetection.git
+cd IndustrialAnomalyDetection
+```
 
-### Model Comparison
+### 2. Sanal ortam oluşturun
 
-![Model Comparison](results/visualizations/final/all_models_comparison.png)
+```powershell
+python -m venv .venv
+```
 
-### Lighting Robustness
+### 3. Sanal ortamı etkinleştirin
 
-![Lighting Robustness](results/visualizations/final/lighting_robustness.png)
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
 
-### Ablation Study
+### 4. Bağımlılıkları yükleyin
 
-![Ablation Study](results/visualizations/final/ablation_image_auroc.png)
+CUDA destekli PyTorch paketleri için ilgili PyTorch paket indeksini kullanın.
 
-## Project Structure
+```powershell
+python -m pip install --upgrade pip
+python -m pip install -r environment/requirements.txt --extra-index-url https://download.pytorch.org/whl/cu126
+```
+
+### 5. Model ağırlıklarını indirin
+
+Model ağırlıkları boyutları nedeniyle GitHub deposuna eklenmemiştir.
+
+[Google Drive – Model Ağırlıkları ve Proje Dosyaları](https://drive.google.com/drive/folders/11qLWCTluhC1WllZ6wM3ZEOjuJGcsPnOH?usp=drive_link)
+
+`IndustrialAnomalyDetection_weights.zip` dosyasını indirin ve proje ana dizinine çıkartın.
+
+Arşiv içerisindeki `results/` ve `weights/` klasörlerinin mevcut proje klasörleriyle birleşmesini sağlayın. Dosya yollarını değiştirmeyin.
+
+### 6. Veri kümesini hazırlayın
+
+VisA veri kümesini resmî kaynağından indirin ve `datasets/VisA/` dizinine yerleştirin.
+
+Veri ayrımında `configs/splits/visa_splits_seed42.csv` dosyasını esas alın.
+
+### 7. Uygulamayı başlatın
+
+```powershell
+python -m streamlit run app.py
+```
+
+Tarayıcı üzerinden `http://localhost:8501` adresini açın.
+
+## Eğitim ve Değerlendirme
+
+Kontrollü PatchCore eğitimleri:
+
+```powershell
+python src/train_controlled_patchcore.py
+```
+
+Model eşiklerinin kalibrasyonu:
+
+```powershell
+python src/calibrate_controlled_thresholds.py
+```
+
+Gerçek test değerlendirmesi:
+
+```powershell
+python src/evaluate_controlled_test.py
+```
+
+Performans ölçümleri:
+
+```powershell
+python src/benchmark_controlled_models.py
+```
+
+Nihai grafiklerin oluşturulması:
+
+```powershell
+python src/generate_finall_figures.py
+```
+
+Eğitim ve değerlendirme işlemleri ilgili veri kümesinin ve gerekli model dosyalarının hazırlanmasını gerektirir. Hazır ağırlıklarla uygulamayı kullanmak için yeniden eğitim yapılması zorunlu değildir.
+
+## Proje Yapısı
 
 ```text
 IndustrialAnomalyDetection/
-├── configs/
-│   └── splits/
-├── datasets/                  # Excluded from Git
-├── src/
-│   ├── train_patchcore.py
-│   ├── train_lighting_patchcore.py
-│   ├── train_lighting_ablation.py
-│   ├── train_padim.py
-│   ├── evaluate_multicategory_test.py
-│   ├── evaluate_padim_test.py
-│   ├── evaluate_real_visa_test.py
-│   ├── generate_final_figures.py
-│   └── generate_model_comparison.py
-├── results/
-│   ├── models/                # Metrics only; weights excluded
-│   ├── validation/
-│   ├── test/
-│   └── visualizations/
-│       └── final/
+├── app.py
 ├── README.md
-└── .gitignore
+├── .gitignore
+├── src/
+├── configs/
+├── datasets/
+├── environment/
+├── experiments/
+├── results/
+│   ├── audit/
+│   ├── controlled_experiment/
+│   └── models/
+├── weights/
+├── report/
+└── demo/
 ```
 
-## Technology Stack
+Veri kümesi ve model ağırlıkları haricî kaynaklardan sağlanmaktadır.
 
-- Python 3.12
-- PyTorch
-- Torchvision
-- Anomalib
-- Scikit-learn
-- NumPy
-- Pandas
-- Matplotlib
-- CUDA
+## Sınırlılıklar
 
-## Reproducibility
+- Aydınlatma çeşitliliği bütün kategorilerde aynı performans artışını sağlamamıştır.
+- Bazı küçük ve düşük kontrastlı kusurlar tespit edilememiştir.
+- Normal doğrulama görüntüleri üzerinden belirlenen eşikler yanlış alarm oranını kontrol etmeyi amaçlamaktadır ancak yüksek recall değerini garanti etmemektedir.
+- Test sonuçları görüldükten sonra geliştirilen ek model konfigürasyonları keşifsel olarak değerlendirilmiştir.
+- Kontrollü protokolde yapılan düzeltmelerden önce test sonuçları görülmüştür.
+- EfficientAD modeli 70.000 adımlık hedef yerine 10.000 adımlık kayıt üzerinden değerlendirilmiştir.
+- Performans ölçümleri kullanılan donanıma bağlıdır.
+- Anomali skorları doğrudan olasılık olarak yorumlanmamalıdır.
+- Anomali ısı haritaları kesin segmentasyon maskeleri değildir.
 
-The project uses random seed 42 and a predefined dataset split.
+## Kaynaklar
 
-The original VisA dataset must be downloaded separately and placed under `datasets/VisA/`.
+- Zou et al. — Spot-the-Difference Self-Supervised Pre-training for Anomaly Detection and Segmentation, 2022.
+- Roth et al. — Towards Total Recall in Industrial Anomaly Detection, 2022.
+- Defard et al. — PaDiM: A Patch Distribution Modeling Framework for Anomaly Detection and Localization, 2021.
+- Batzner et al. — EfficientAD: Accurate Visual Anomaly Detection at Millisecond-Level Latencies, 2024.
+- Kirillov et al. — Segment Anything, 2023.
+- Anomalib: https://github.com/open-edge-platform/anomalib
+- PyTorch: https://pytorch.org/
+- Streamlit: https://streamlit.io/
 
-Example training commands:
-
-```bash
-python src/train_patchcore.py --category candle
-python src/train_lighting_patchcore.py --category candle
-python src/train_padim.py --category candle
-```
-
-Example evaluation commands:
-
-```bash
-python src/evaluate_multicategory_test.py --category capsules
-python src/evaluate_padim_test.py --category capsules
-```
-
-Model weights and the original dataset are excluded from Git due to their size.
-
-## Project Status
-
-Experimental implementation and evaluation completed.

@@ -1,0 +1,5 @@
+model_id,category,model,seed,kind,severity,normal_count,anomaly_count,image_auroc,pixel_auroc,recall,fpr,mean_anomaly_score,mean_score_delta,paired_increase,normal_to_anomaly_count
+capsules/baseline/seed42,capsules,baseline,42,all,all,4,36,0.46875,0.6890524468846628,0.0,0.0,75.76992162068684,0.0006383260091145834,,
+pcb1/baseline/seed42,pcb1,baseline,42,all,all,4,36,0.5138888888888888,0.8429260883864782,0.0,0.0,73.4587819841173,0.00036218431260850694,,
+capsules/tiled/seed42,capsules,tiled,42,all,all,4,36,0.5034722222222222,0.5798019095767224,0.0,0.0,,1.2715657552083333e-06,0.16666666666666666,0.0
+pcb1/tiled/seed42,pcb1,tiled,42,all,all,4,36,0.5520833333333333,0.9502542759287903,0.0,0.0,,8.328755696614583e-05,0.6944444444444444,0.0

@@ -1,0 +1,19 @@
+{
+  "category": "capsules",
+  "steps": 10000,
+  "original_target_steps": 70000,
+  "training_images": 433,
+  "validation_images": 109,
+  "training_seconds": 901.2155274999677,
+  "peak_gpu_mib": 375.14453125,
+  "final_loss": 1.7801148891448975,
+  "threshold": 0.24116155207157128,
+  "quantile": 0.95,
+  "validation_false_positives": 6,
+  "validation_fpr": 0.05504587155963303,
+  "finalization_seconds": 7.580347099981736,
+  "source_checkpoint_sha256": "a09e4d384aff84045d56f6bf62a2d1143292d240189935d46297b91c303582c5",
+  "checkpoint_sha256": "872c9541832278edd332df492720d63f100b7c45251c8a1e5d849859c55321dc",
+  "training_manifest_sha256": "15f280b3101878258385af3442fd90fa4e5e5363e84a468823f60769a7fe3b1f",
+  "device": "cuda"
+}

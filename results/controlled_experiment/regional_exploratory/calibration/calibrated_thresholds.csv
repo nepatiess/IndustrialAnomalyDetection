@@ -1,0 +1,2 @@
+model_id,category,model,seed,image_size,checkpoint,checkpoint_sha256,method,percentile,validation_count,threshold,min_score,max_score,mean_score,std_score,median_score,validation_false_positives,validation_fpr
+pcb1/regional/seed42,pcb1,regional,42,256,results/controlled_experiment/regional_exploratory/models/pcb1/regional_memory_bank.pt,576a046a7b41bafbce4f9e194da8cb533e5f28d56659ac5b62da43f898706f75,normal_validation_percentile,95,181,78.96185302734375,71.41107940673828,81.8431167602539,75.76261138916016,1.9049239652773209,75.36508178710938,10,0.055248618784530384

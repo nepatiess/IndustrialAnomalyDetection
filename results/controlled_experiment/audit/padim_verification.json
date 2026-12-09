@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "training_files": 1876,
+  "models": [
+    {
+      "category": "candle",
+      "training_files": 720,
+      "content_match": true,
+      "checkpoint_sha256": "0bf5a4b72dce6731597e1642133f3b3a25c9aef6e2651a82a3278ae645abb299",
+      "checkpoint_bytes": 176672538,
+      "strict_load": true,
+      "finite_state": true,
+      "smoke_score": 16.079505920410156,
+      "map_shape": [
+        256,
+        256
+      ],
+      "passed": true
+    },
+    {
+      "category": "capsules",
+      "training_files": 433,
+      "content_match": true,
+      "checkpoint_sha256": "e72ddec67f0e0e63f678d1a7ad6ad6064e7245550fdeb3c2da1888edec99c453",
+      "checkpoint_bytes": 176672538,
+      "strict_load": true,
+      "finite_state": true,
+      "smoke_score": 25.105287551879883,
+      "map_shape": [
+        256,
+        256
+      ],
+      "passed": true
+    },
+    {
+      "category": "pcb1",
+      "training_files": 723,
+      "content_match": true,
+      "checkpoint_sha256": "c83a3dc5d9f5cf2e1928642294fd530e4eb46eaaa007159400b633ea37bd63e4",
+      "checkpoint_bytes": 176672538,
+      "strict_load": true,
+      "finite_state": true,
+      "smoke_score": 13.323506355285645,
+      "map_shape": [
+        256,
+        256
+      ],
+      "passed": true
+    }
+  ]
+}

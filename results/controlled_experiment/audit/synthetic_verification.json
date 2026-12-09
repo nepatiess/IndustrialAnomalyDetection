@@ -1,0 +1,1455 @@
+{
+  "passed": true,
+  "normal_sources": 180,
+  "synthetic_images": 180,
+  "defect_counts": {
+    "low_contrast_spot": 60,
+    "thin_scratch": 60,
+    "color_shift": 60
+  },
+  "split_overlap": false,
+  "outside_changed_pixels": 0,
+  "transformation_matches": 180,
+  "details": [
+    {
+      "filename": "hard_0001.png",
+      "source_image": "candle/Data/Images/Normal/0003.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 51,
+      "changed_inside": 51,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0002.png",
+      "source_image": "candle/Data/Images/Normal/0006.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 13,
+      "changed_inside": 13,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0003.png",
+      "source_image": "candle/Data/Images/Normal/0012.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 341,
+      "changed_inside": 341,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0004.png",
+      "source_image": "candle/Data/Images/Normal/0031.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 107,
+      "changed_inside": 107,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0005.png",
+      "source_image": "candle/Data/Images/Normal/0033.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 46,
+      "changed_inside": 46,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0006.png",
+      "source_image": "candle/Data/Images/Normal/0036.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 143,
+      "changed_inside": 143,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0007.png",
+      "source_image": "candle/Data/Images/Normal/0038.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 75,
+      "changed_inside": 75,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0008.png",
+      "source_image": "candle/Data/Images/Normal/0051.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 21,
+      "changed_inside": 21,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0009.png",
+      "source_image": "candle/Data/Images/Normal/0053.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 341,
+      "changed_inside": 341,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0010.png",
+      "source_image": "candle/Data/Images/Normal/0055.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 61,
+      "changed_inside": 61,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0011.png",
+      "source_image": "candle/Data/Images/Normal/0064.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 13,
+      "changed_inside": 13,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0012.png",
+      "source_image": "candle/Data/Images/Normal/0072.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 213,
+      "changed_inside": 213,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0013.png",
+      "source_image": "candle/Data/Images/Normal/0074.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 151,
+      "changed_inside": 151,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0014.png",
+      "source_image": "candle/Data/Images/Normal/0078.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 15,
+      "changed_inside": 15,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0015.png",
+      "source_image": "candle/Data/Images/Normal/0080.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 143,
+      "changed_inside": 143,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0016.png",
+      "source_image": "candle/Data/Images/Normal/0087.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 143,
+      "changed_inside": 143,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0017.png",
+      "source_image": "candle/Data/Images/Normal/0088.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 48,
+      "changed_inside": 48,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0018.png",
+      "source_image": "candle/Data/Images/Normal/0096.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 281,
+      "changed_inside": 281,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0019.png",
+      "source_image": "candle/Data/Images/Normal/0101.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 51,
+      "changed_inside": 51,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0020.png",
+      "source_image": "candle/Data/Images/Normal/0102.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 23,
+      "changed_inside": 23,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0021.png",
+      "source_image": "candle/Data/Images/Normal/0103.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 247,
+      "changed_inside": 247,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0022.png",
+      "source_image": "candle/Data/Images/Normal/0108.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 51,
+      "changed_inside": 51,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0023.png",
+      "source_image": "candle/Data/Images/Normal/0112.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 20,
+      "changed_inside": 20,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0024.png",
+      "source_image": "candle/Data/Images/Normal/0113.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 221,
+      "changed_inside": 221,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0025.png",
+      "source_image": "candle/Data/Images/Normal/0121.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 151,
+      "changed_inside": 151,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0026.png",
+      "source_image": "candle/Data/Images/Normal/0123.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 11,
+      "changed_inside": 11,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0027.png",
+      "source_image": "candle/Data/Images/Normal/0126.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 111,
+      "changed_inside": 111,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0028.png",
+      "source_image": "candle/Data/Images/Normal/0136.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 125,
+      "changed_inside": 125,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0029.png",
+      "source_image": "candle/Data/Images/Normal/0150.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 19,
+      "changed_inside": 19,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0030.png",
+      "source_image": "candle/Data/Images/Normal/0151.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 221,
+      "changed_inside": 221,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0031.png",
+      "source_image": "candle/Data/Images/Normal/0155.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 129,
+      "changed_inside": 129,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0032.png",
+      "source_image": "candle/Data/Images/Normal/0166.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 26,
+      "changed_inside": 26,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0033.png",
+      "source_image": "candle/Data/Images/Normal/0171.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 161,
+      "changed_inside": 161,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0034.png",
+      "source_image": "candle/Data/Images/Normal/0175.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 61,
+      "changed_inside": 61,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0035.png",
+      "source_image": "candle/Data/Images/Normal/0177.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 11,
+      "changed_inside": 11,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0036.png",
+      "source_image": "candle/Data/Images/Normal/0181.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 111,
+      "changed_inside": 111,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0037.png",
+      "source_image": "candle/Data/Images/Normal/0182.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 107,
+      "changed_inside": 107,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0038.png",
+      "source_image": "candle/Data/Images/Normal/0191.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 30,
+      "changed_inside": 30,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0039.png",
+      "source_image": "candle/Data/Images/Normal/0216.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 191,
+      "changed_inside": 191,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0040.png",
+      "source_image": "candle/Data/Images/Normal/0223.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 107,
+      "changed_inside": 107,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0041.png",
+      "source_image": "candle/Data/Images/Normal/0234.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 42,
+      "changed_inside": 42,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0042.png",
+      "source_image": "candle/Data/Images/Normal/0236.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 221,
+      "changed_inside": 221,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0043.png",
+      "source_image": "candle/Data/Images/Normal/0238.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 89,
+      "changed_inside": 89,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0044.png",
+      "source_image": "candle/Data/Images/Normal/0241.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 11,
+      "changed_inside": 11,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0045.png",
+      "source_image": "candle/Data/Images/Normal/0244.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 111,
+      "changed_inside": 111,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0046.png",
+      "source_image": "candle/Data/Images/Normal/0245.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 111,
+      "changed_inside": 111,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0047.png",
+      "source_image": "candle/Data/Images/Normal/0246.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 15,
+      "changed_inside": 15,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0048.png",
+      "source_image": "candle/Data/Images/Normal/0249.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 199,
+      "changed_inside": 199,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0049.png",
+      "source_image": "candle/Data/Images/Normal/0254.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 107,
+      "changed_inside": 107,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0050.png",
+      "source_image": "candle/Data/Images/Normal/0255.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 17,
+      "changed_inside": 17,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0051.png",
+      "source_image": "candle/Data/Images/Normal/0259.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 341,
+      "changed_inside": 341,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0052.png",
+      "source_image": "candle/Data/Images/Normal/0272.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 75,
+      "changed_inside": 75,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0053.png",
+      "source_image": "candle/Data/Images/Normal/0274.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 15,
+      "changed_inside": 15,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0054.png",
+      "source_image": "candle/Data/Images/Normal/0279.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 125,
+      "changed_inside": 125,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0055.png",
+      "source_image": "candle/Data/Images/Normal/0292.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 61,
+      "changed_inside": 61,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0056.png",
+      "source_image": "candle/Data/Images/Normal/0293.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 13,
+      "changed_inside": 13,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0057.png",
+      "source_image": "candle/Data/Images/Normal/0295.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 247,
+      "changed_inside": 247,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0058.png",
+      "source_image": "candle/Data/Images/Normal/0298.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 97,
+      "changed_inside": 97,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0059.png",
+      "source_image": "candle/Data/Images/Normal/0299.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 34,
+      "changed_inside": 34,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0060.png",
+      "source_image": "candle/Data/Images/Normal/0301.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 191,
+      "changed_inside": 191,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0061.png",
+      "source_image": "candle/Data/Images/Normal/0308.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 143,
+      "changed_inside": 143,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0062.png",
+      "source_image": "candle/Data/Images/Normal/0311.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 48,
+      "changed_inside": 48,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0063.png",
+      "source_image": "candle/Data/Images/Normal/0324.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 183,
+      "changed_inside": 183,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0064.png",
+      "source_image": "candle/Data/Images/Normal/0328.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 143,
+      "changed_inside": 143,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0065.png",
+      "source_image": "candle/Data/Images/Normal/0351.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 23,
+      "changed_inside": 23,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0066.png",
+      "source_image": "candle/Data/Images/Normal/0352.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 177,
+      "changed_inside": 177,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0067.png",
+      "source_image": "candle/Data/Images/Normal/0361.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 151,
+      "changed_inside": 151,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0068.png",
+      "source_image": "candle/Data/Images/Normal/0374.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 15,
+      "changed_inside": 15,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0069.png",
+      "source_image": "candle/Data/Images/Normal/0379.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 177,
+      "changed_inside": 177,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0070.png",
+      "source_image": "candle/Data/Images/Normal/0383.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 177,
+      "changed_inside": 177,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0071.png",
+      "source_image": "candle/Data/Images/Normal/0395.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 11,
+      "changed_inside": 11,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0072.png",
+      "source_image": "candle/Data/Images/Normal/0399.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 183,
+      "changed_inside": 183,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0073.png",
+      "source_image": "candle/Data/Images/Normal/0404.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 107,
+      "changed_inside": 107,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0074.png",
+      "source_image": "candle/Data/Images/Normal/0407.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 34,
+      "changed_inside": 34,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0075.png",
+      "source_image": "candle/Data/Images/Normal/0413.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 235,
+      "changed_inside": 235,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0076.png",
+      "source_image": "candle/Data/Images/Normal/0422.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 75,
+      "changed_inside": 75,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0077.png",
+      "source_image": "candle/Data/Images/Normal/0424.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 13,
+      "changed_inside": 13,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0078.png",
+      "source_image": "candle/Data/Images/Normal/0425.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 125,
+      "changed_inside": 125,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0079.png",
+      "source_image": "candle/Data/Images/Normal/0426.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 111,
+      "changed_inside": 111,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0080.png",
+      "source_image": "candle/Data/Images/Normal/0431.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 30,
+      "changed_inside": 30,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0081.png",
+      "source_image": "candle/Data/Images/Normal/0442.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 199,
+      "changed_inside": 199,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0082.png",
+      "source_image": "candle/Data/Images/Normal/0445.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 143,
+      "changed_inside": 143,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0083.png",
+      "source_image": "candle/Data/Images/Normal/0447.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 30,
+      "changed_inside": 30,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0084.png",
+      "source_image": "candle/Data/Images/Normal/0467.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 177,
+      "changed_inside": 177,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0085.png",
+      "source_image": "candle/Data/Images/Normal/0471.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 97,
+      "changed_inside": 97,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0086.png",
+      "source_image": "candle/Data/Images/Normal/0477.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 46,
+      "changed_inside": 46,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0087.png",
+      "source_image": "candle/Data/Images/Normal/0487.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 307,
+      "changed_inside": 307,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0088.png",
+      "source_image": "candle/Data/Images/Normal/0503.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 75,
+      "changed_inside": 75,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0089.png",
+      "source_image": "candle/Data/Images/Normal/0508.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 26,
+      "changed_inside": 26,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0090.png",
+      "source_image": "candle/Data/Images/Normal/0513.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 151,
+      "changed_inside": 151,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0091.png",
+      "source_image": "candle/Data/Images/Normal/0515.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 143,
+      "changed_inside": 143,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0092.png",
+      "source_image": "candle/Data/Images/Normal/0519.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 21,
+      "changed_inside": 21,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0093.png",
+      "source_image": "candle/Data/Images/Normal/0527.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 199,
+      "changed_inside": 199,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0094.png",
+      "source_image": "candle/Data/Images/Normal/0555.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 89,
+      "changed_inside": 89,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0095.png",
+      "source_image": "candle/Data/Images/Normal/0561.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 23,
+      "changed_inside": 23,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0096.png",
+      "source_image": "candle/Data/Images/Normal/0562.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 191,
+      "changed_inside": 191,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0097.png",
+      "source_image": "candle/Data/Images/Normal/0567.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 177,
+      "changed_inside": 177,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0098.png",
+      "source_image": "candle/Data/Images/Normal/0572.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 19,
+      "changed_inside": 19,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0099.png",
+      "source_image": "candle/Data/Images/Normal/0592.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 191,
+      "changed_inside": 191,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0100.png",
+      "source_image": "candle/Data/Images/Normal/0597.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 177,
+      "changed_inside": 177,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0101.png",
+      "source_image": "candle/Data/Images/Normal/0600.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 19,
+      "changed_inside": 19,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0102.png",
+      "source_image": "candle/Data/Images/Normal/0602.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 273,
+      "changed_inside": 273,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0103.png",
+      "source_image": "candle/Data/Images/Normal/0609.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 81,
+      "changed_inside": 81,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0104.png",
+      "source_image": "candle/Data/Images/Normal/0618.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 34,
+      "changed_inside": 34,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0105.png",
+      "source_image": "candle/Data/Images/Normal/0620.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 199,
+      "changed_inside": 199,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0106.png",
+      "source_image": "candle/Data/Images/Normal/0625.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 177,
+      "changed_inside": 177,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0107.png",
+      "source_image": "candle/Data/Images/Normal/0630.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 16,
+      "changed_inside": 16,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0108.png",
+      "source_image": "candle/Data/Images/Normal/0637.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 177,
+      "changed_inside": 177,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0109.png",
+      "source_image": "candle/Data/Images/Normal/0649.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 89,
+      "changed_inside": 89,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0110.png",
+      "source_image": "candle/Data/Images/Normal/0656.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 19,
+      "changed_inside": 19,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0111.png",
+      "source_image": "candle/Data/Images/Normal/0658.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 177,
+      "changed_inside": 177,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0112.png",
+      "source_image": "candle/Data/Images/Normal/0664.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 129,
+      "changed_inside": 129,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0113.png",
+      "source_image": "candle/Data/Images/Normal/0665.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 16,
+      "changed_inside": 16,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0114.png",
+      "source_image": "candle/Data/Images/Normal/0671.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 197,
+      "changed_inside": 197,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0115.png",
+      "source_image": "candle/Data/Images/Normal/0678.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 51,
+      "changed_inside": 51,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0116.png",
+      "source_image": "candle/Data/Images/Normal/0680.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 20,
+      "changed_inside": 20,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0117.png",
+      "source_image": "candle/Data/Images/Normal/0687.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 199,
+      "changed_inside": 199,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0118.png",
+      "source_image": "candle/Data/Images/Normal/0700.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 89,
+      "changed_inside": 89,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0119.png",
+      "source_image": "candle/Data/Images/Normal/0710.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 21,
+      "changed_inside": 21,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0120.png",
+      "source_image": "candle/Data/Images/Normal/0711.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 143,
+      "changed_inside": 143,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0121.png",
+      "source_image": "candle/Data/Images/Normal/0718.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 75,
+      "changed_inside": 75,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0122.png",
+      "source_image": "candle/Data/Images/Normal/0722.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 11,
+      "changed_inside": 11,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0123.png",
+      "source_image": "candle/Data/Images/Normal/0723.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 341,
+      "changed_inside": 341,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0124.png",
+      "source_image": "candle/Data/Images/Normal/0724.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 95,
+      "changed_inside": 95,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0125.png",
+      "source_image": "candle/Data/Images/Normal/0727.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 24,
+      "changed_inside": 24,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0126.png",
+      "source_image": "candle/Data/Images/Normal/0733.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 161,
+      "changed_inside": 161,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0127.png",
+      "source_image": "candle/Data/Images/Normal/0736.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 129,
+      "changed_inside": 129,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0128.png",
+      "source_image": "candle/Data/Images/Normal/0743.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 19,
+      "changed_inside": 19,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0129.png",
+      "source_image": "candle/Data/Images/Normal/0749.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 255,
+      "changed_inside": 255,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0130.png",
+      "source_image": "candle/Data/Images/Normal/0760.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 107,
+      "changed_inside": 107,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0131.png",
+      "source_image": "candle/Data/Images/Normal/0767.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 38,
+      "changed_inside": 38,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0132.png",
+      "source_image": "candle/Data/Images/Normal/0772.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 177,
+      "changed_inside": 177,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0133.png",
+      "source_image": "candle/Data/Images/Normal/0774.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 97,
+      "changed_inside": 97,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0134.png",
+      "source_image": "candle/Data/Images/Normal/0775.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 38,
+      "changed_inside": 38,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0135.png",
+      "source_image": "candle/Data/Images/Normal/0777.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 183,
+      "changed_inside": 183,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0136.png",
+      "source_image": "candle/Data/Images/Normal/0781.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 61,
+      "changed_inside": 61,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0137.png",
+      "source_image": "candle/Data/Images/Normal/0793.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 26,
+      "changed_inside": 26,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0138.png",
+      "source_image": "candle/Data/Images/Normal/0799.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 307,
+      "changed_inside": 307,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0139.png",
+      "source_image": "candle/Data/Images/Normal/0803.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 111,
+      "changed_inside": 111,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0140.png",
+      "source_image": "candle/Data/Images/Normal/0817.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 13,
+      "changed_inside": 13,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0141.png",
+      "source_image": "candle/Data/Images/Normal/0819.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 199,
+      "changed_inside": 199,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0142.png",
+      "source_image": "candle/Data/Images/Normal/0828.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 75,
+      "changed_inside": 75,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0143.png",
+      "source_image": "candle/Data/Images/Normal/0830.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 13,
+      "changed_inside": 13,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0144.png",
+      "source_image": "candle/Data/Images/Normal/0831.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 143,
+      "changed_inside": 143,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0145.png",
+      "source_image": "candle/Data/Images/Normal/0838.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 143,
+      "changed_inside": 143,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0146.png",
+      "source_image": "candle/Data/Images/Normal/0842.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 48,
+      "changed_inside": 48,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0147.png",
+      "source_image": "candle/Data/Images/Normal/0843.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 255,
+      "changed_inside": 255,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0148.png",
+      "source_image": "candle/Data/Images/Normal/0847.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 151,
+      "changed_inside": 151,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0149.png",
+      "source_image": "candle/Data/Images/Normal/0850.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 17,
+      "changed_inside": 17,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0150.png",
+      "source_image": "candle/Data/Images/Normal/0862.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 281,
+      "changed_inside": 281,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0151.png",
+      "source_image": "candle/Data/Images/Normal/0866.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 199,
+      "changed_inside": 199,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0152.png",
+      "source_image": "candle/Data/Images/Normal/0873.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 30,
+      "changed_inside": 30,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0153.png",
+      "source_image": "candle/Data/Images/Normal/0877.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 255,
+      "changed_inside": 255,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0154.png",
+      "source_image": "candle/Data/Images/Normal/0878.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 151,
+      "changed_inside": 151,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0155.png",
+      "source_image": "candle/Data/Images/Normal/0886.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 13,
+      "changed_inside": 13,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0156.png",
+      "source_image": "candle/Data/Images/Normal/0896.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 197,
+      "changed_inside": 197,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0157.png",
+      "source_image": "candle/Data/Images/Normal/0904.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 61,
+      "changed_inside": 61,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0158.png",
+      "source_image": "candle/Data/Images/Normal/0905.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 32,
+      "changed_inside": 32,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0159.png",
+      "source_image": "candle/Data/Images/Normal/0914.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 255,
+      "changed_inside": 255,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0160.png",
+      "source_image": "candle/Data/Images/Normal/0915.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 111,
+      "changed_inside": 111,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0161.png",
+      "source_image": "candle/Data/Images/Normal/0917.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 17,
+      "changed_inside": 17,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0162.png",
+      "source_image": "candle/Data/Images/Normal/0921.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 125,
+      "changed_inside": 125,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0163.png",
+      "source_image": "candle/Data/Images/Normal/0925.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 89,
+      "changed_inside": 89,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0164.png",
+      "source_image": "candle/Data/Images/Normal/0930.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 26,
+      "changed_inside": 26,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0165.png",
+      "source_image": "candle/Data/Images/Normal/0941.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 177,
+      "changed_inside": 177,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0166.png",
+      "source_image": "candle/Data/Images/Normal/0948.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 143,
+      "changed_inside": 143,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0167.png",
+      "source_image": "candle/Data/Images/Normal/0949.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 13,
+      "changed_inside": 13,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0168.png",
+      "source_image": "candle/Data/Images/Normal/0950.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 183,
+      "changed_inside": 183,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0169.png",
+      "source_image": "candle/Data/Images/Normal/0954.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 125,
+      "changed_inside": 125,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0170.png",
+      "source_image": "candle/Data/Images/Normal/0959.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 30,
+      "changed_inside": 30,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0171.png",
+      "source_image": "candle/Data/Images/Normal/0966.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 221,
+      "changed_inside": 221,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0172.png",
+      "source_image": "candle/Data/Images/Normal/0971.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 89,
+      "changed_inside": 89,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0173.png",
+      "source_image": "candle/Data/Images/Normal/0976.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 38,
+      "changed_inside": 38,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0174.png",
+      "source_image": "candle/Data/Images/Normal/0980.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 191,
+      "changed_inside": 191,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0175.png",
+      "source_image": "candle/Data/Images/Normal/0981.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 107,
+      "changed_inside": 107,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0176.png",
+      "source_image": "candle/Data/Images/Normal/0984.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 13,
+      "changed_inside": 13,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0177.png",
+      "source_image": "candle/Data/Images/Normal/0988.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 161,
+      "changed_inside": 161,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0178.png",
+      "source_image": "candle/Data/Images/Normal/0990.JPG",
+      "defect_type": "low_contrast_spot",
+      "mask_pixels": 143,
+      "changed_inside": 143,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0179.png",
+      "source_image": "candle/Data/Images/Normal/0992.JPG",
+      "defect_type": "thin_scratch",
+      "mask_pixels": 17,
+      "changed_inside": 17,
+      "changed_outside": 0
+    },
+    {
+      "filename": "hard_0180.png",
+      "source_image": "candle/Data/Images/Normal/0998.JPG",
+      "defect_type": "color_shift",
+      "mask_pixels": 221,
+      "changed_inside": 221,
+      "changed_outside": 0
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "category": "capsules",
+  "model": "lighting",
+  "seed": 123,
+  "image_size": 256,
+  "interpolation": "bilinear",
+  "batch_size": 1,
+  "training_images": 433,
+  "candidate_patches": 27712,
+  "memory_bank_size": 2048,
+  "embedding_dimension": 1536,
+  "original_patches_per_image": 32,
+  "augmented_patches_per_image": 32,
+  "patch_indices_sha256": "fc01edbd784169f840063254de03546d5ca89dba1223b6d29e83a46502e4eb55",
+  "training_manifest_sha256": "15f280b3101878258385af3442fd90fa4e5e5363e84a468823f60769a7fe3b1f",
+  "training_time_seconds": 14.2,
+  "peak_gpu_memory_mb": 497.89,
+  "device": "cuda"
+}

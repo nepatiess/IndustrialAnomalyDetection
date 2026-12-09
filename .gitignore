@@ -36,3 +36,10 @@ Thumbs.db
 # Generated visualizations
 results/visualizations/*
 !results/visualizations/final/
+# Model weights and archives
+*.pt
+*.zip
+*.tmp
+
+# Local inventory
+experiments/results_inventory.csv

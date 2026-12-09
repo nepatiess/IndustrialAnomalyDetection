@@ -1,0 +1,62 @@
+[
+    {
+        "category": "candle",
+        "train_count": 720,
+        "validation_count": 180,
+        "test_count": 200,
+        "checks": {
+            "official_test_preserved": true,
+            "official_train_preserved": true,
+            "train_val_disjoint": true,
+            "train_test_disjoint": true,
+            "val_test_disjoint": true,
+            "train_val_normal_only": true,
+            "no_duplicate_images": true,
+            "all_images_exist": true,
+            "all_anomaly_masks_exist": true,
+            "prepared_train_matches_manifest": true,
+            "valid_split_names": true
+        },
+        "passed": true
+    },
+    {
+        "category": "capsules",
+        "train_count": 433,
+        "validation_count": 109,
+        "test_count": 160,
+        "checks": {
+            "official_test_preserved": true,
+            "official_train_preserved": true,
+            "train_val_disjoint": true,
+            "train_test_disjoint": true,
+            "val_test_disjoint": true,
+            "train_val_normal_only": true,
+            "no_duplicate_images": true,
+            "all_images_exist": true,
+            "all_anomaly_masks_exist": true,
+            "prepared_train_matches_manifest": true,
+            "valid_split_names": true
+        },
+        "passed": true
+    },
+    {
+        "category": "pcb1",
+        "train_count": 723,
+        "validation_count": 181,
+        "test_count": 200,
+        "checks": {
+            "official_test_preserved": true,
+            "official_train_preserved": true,
+            "train_val_disjoint": true,
+            "train_test_disjoint": true,
+            "val_test_disjoint": true,
+            "train_val_normal_only": true,
+            "no_duplicate_images": true,
+            "all_images_exist": true,
+            "all_anomaly_masks_exist": true,
+            "prepared_train_matches_manifest": true,
+            "valid_split_names": true
+        },
+        "passed": true
+    }
+]

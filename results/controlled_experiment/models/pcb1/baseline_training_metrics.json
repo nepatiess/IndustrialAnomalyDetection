@@ -1,0 +1,19 @@
+{
+  "category": "pcb1",
+  "model": "baseline",
+  "seed": 42,
+  "image_size": 256,
+  "interpolation": "bilinear",
+  "batch_size": 1,
+  "training_images": 723,
+  "candidate_patches": 46272,
+  "memory_bank_size": 2048,
+  "embedding_dimension": 1536,
+  "original_patches_per_image": 64,
+  "augmented_patches_per_image": 0,
+  "patch_indices_sha256": "090b9bf4e1a809d8d0d6933c841a89667931498d8b7bd8f04ea81989258edd03",
+  "training_manifest_sha256": "596a2b69a47d62e91ac107678a28857fc262ddb45c0daaaee7d44c70e4cd50ee",
+  "training_time_seconds": 22.37,
+  "peak_gpu_memory_mb": 752.43,
+  "device": "cuda"
+}

@@ -1,2 +1,0 @@
-category,model,sample_count,image_auroc,average_precision,pixel_auroc
-capsules,padim,160,0.6281666666666668,0.7594816849250838,0.9153010952916236

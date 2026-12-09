@@ -1,0 +1,10 @@
+{
+    "experiment": "E5_PatchCore_Bank8192",
+    "category": "capsules",
+    "training_images": 433,
+    "candidate_patches": 27712,
+    "memory_bank_size": 8192,
+    "training_time_seconds": 16.22,
+    "peak_gpu_memory_mb": 516.09,
+    "device": "cuda"
+}

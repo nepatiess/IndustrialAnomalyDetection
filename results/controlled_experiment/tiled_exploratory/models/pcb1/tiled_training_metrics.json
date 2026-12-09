@@ -1,0 +1,27 @@
+{
+  "category": "pcb1",
+  "model": "tiled",
+  "seed": 42,
+  "backbone": "wide_resnet50_2",
+  "layers": [
+    "layer2",
+    "layer3"
+  ],
+  "image_size": 256,
+  "interpolation": "bilinear",
+  "overlap": 0.25,
+  "tile_count": 4,
+  "patches_per_tile": 16,
+  "training_images": 723,
+  "candidate_patches": 46272,
+  "memory_bank_size": 2048,
+  "embedding_dimension": 1536,
+  "batch_size": 1,
+  "training_manifest_sha256": "596a2b69a47d62e91ac107678a28857fc262ddb45c0daaaee7d44c70e4cd50ee",
+  "patch_indices_sha256": "92d6a6a966e8b9c2b1d9571f22f488d0625f955b9aaf0e16ed4c2c28b76f5d92",
+  "tile_code_sha256": "3f679cc49f8305fc120d4b48f103d16fef11a45501faba84e283be4f95768cec",
+  "training_time_seconds": 41.98002469999483,
+  "peak_gpu_memory_mb": 658.89599609375,
+  "device": "cuda",
+  "checkpoint_sha256": "5c2ca0494807eeb2f1ea1f3ce1f758e56307a75fc13af0ecae33d7a8f8caf5b2"
+}

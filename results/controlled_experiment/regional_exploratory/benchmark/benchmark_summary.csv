@@ -1,0 +1,2 @@
+model_id,category,model,seed,image_size,checkpoint_sha256,device,gpu,batch_size,warmup,repeats,sample,checkpoint_size_mib,total_tensor_size_mib,mean_inference_ms,std_inference_ms,p95_inference_ms,fps,resident_gpu_memory_mib,peak_gpu_memory_mib
+pcb1/regional/seed42,pcb1,regional,42,256,576a046a7b41bafbce4f9e194da8cb533e5f28d56659ac5b62da43f898706f75,cuda,NVIDIA GeForce RTX 3060 Laptop GPU,1,20,100,pcb1/Data/Images/Normal/0006.JPG,12.002567291259766,106.99837970733643,8.054573000408709,0.10362907692880573,8.247345016570762,124.15307427833325,117.89599609375,144.900390625

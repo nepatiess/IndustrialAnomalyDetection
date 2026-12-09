@@ -1,0 +1,2 @@
+model_id,category,model,seed,image_size,threshold,checkpoint_sha256,sample_count,pixel_grid,image_auroc,average_precision,pixel_auroc,accuracy,precision,recall,f1,balanced_accuracy,fpr,tn,fp,fn,tp
+pcb1/regional/seed42,pcb1,regional,42,256,78.96185302734375,576a046a7b41bafbce4f9e194da8cb533e5f28d56659ac5b62da43f898706f75,200,256,0.8202,0.8097125449689836,0.9717705498063312,0.645,0.8085106382978723,0.38,0.5170068027210885,0.6449999999999999,0.09,91,9,62,38

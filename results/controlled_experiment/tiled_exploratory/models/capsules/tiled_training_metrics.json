@@ -1,0 +1,27 @@
+{
+  "category": "capsules",
+  "model": "tiled",
+  "seed": 42,
+  "backbone": "wide_resnet50_2",
+  "layers": [
+    "layer2",
+    "layer3"
+  ],
+  "image_size": 256,
+  "interpolation": "bilinear",
+  "overlap": 0.25,
+  "tile_count": 4,
+  "patches_per_tile": 16,
+  "training_images": 433,
+  "candidate_patches": 27712,
+  "memory_bank_size": 2048,
+  "embedding_dimension": 1536,
+  "batch_size": 1,
+  "training_manifest_sha256": "15f280b3101878258385af3442fd90fa4e5e5363e84a468823f60769a7fe3b1f",
+  "patch_indices_sha256": "e1e90db48789961e4038dbf1f4fe820f86dc25a32b7b158b3804b76ad40f6ac1",
+  "tile_code_sha256": "3f679cc49f8305fc120d4b48f103d16fef11a45501faba84e283be4f95768cec",
+  "training_time_seconds": 28.37168979999842,
+  "peak_gpu_memory_mb": 431.52099609375,
+  "device": "cuda",
+  "checkpoint_sha256": "024108d354f8f493c18f7a72b21cd22831c521f3525c2649ccd5ec3421057c71"
+}

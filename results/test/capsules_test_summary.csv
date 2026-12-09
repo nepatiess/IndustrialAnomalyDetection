@@ -1,3 +1,0 @@
-category,model,sample_count,image_auroc,average_precision,pixel_auroc
-capsules,baseline,160,0.7,0.8331751601888273,0.9615177722396071
-capsules,lighting,160,0.6268333333333334,0.7776014092097974,0.9458660270426449

@@ -1,0 +1,10 @@
+{
+    "experiment": "E7_PatchCore_Resolution384_Patch256",
+    "category": "capsules",
+    "training_images": 433,
+    "candidate_patches": 110848,
+    "memory_bank_size": 2048,
+    "training_time_seconds": 16.66,
+    "peak_gpu_memory_mb": 1673.38,
+    "device": "cuda"
+}

@@ -1,0 +1,13 @@
+filename,source_image,raw_masks,filtered_candidates,v2_filter_count,shadow_rejected
+586.JPG,capsules/Data/Images/Normal/586.JPG,61,20,20,0
+080.JPG,capsules/Data/Images/Normal/080.JPG,75,20,20,0
+044.JPG,capsules/Data/Images/Normal/044.JPG,69,20,20,0
+118.JPG,capsules/Data/Images/Normal/118.JPG,65,20,20,0
+573.JPG,capsules/Data/Images/Normal/573.JPG,62,20,20,0
+088.JPG,capsules/Data/Images/Normal/088.JPG,73,20,20,0
+066.JPG,capsules/Data/Images/Normal/066.JPG,72,20,20,0
+489.JPG,capsules/Data/Images/Normal/489.JPG,64,20,20,0
+388.JPG,capsules/Data/Images/Normal/388.JPG,67,20,20,0
+128.JPG,capsules/Data/Images/Normal/128.JPG,78,20,20,0
+131.JPG,capsules/Data/Images/Normal/131.JPG,72,20,20,0
+255.JPG,capsules/Data/Images/Normal/255.JPG,63,20,20,0

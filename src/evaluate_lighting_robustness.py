@@ -1,4 +1,4 @@
-
+﻿
 from pathlib import Path
 import csv
 import json
@@ -268,6 +268,7 @@ def main():
                 "condition",
                 "image_auroc",
                 "normal_mean",
+                "normal_mean",
                 "synthetic_mean",
             ],
         )
@@ -289,3 +290,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

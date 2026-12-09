@@ -1,0 +1,19 @@
+{
+  "category": "candle",
+  "model": "baseline",
+  "seed": 2026,
+  "image_size": 256,
+  "interpolation": "bilinear",
+  "batch_size": 1,
+  "training_images": 720,
+  "candidate_patches": 46080,
+  "memory_bank_size": 2048,
+  "embedding_dimension": 1536,
+  "original_patches_per_image": 64,
+  "augmented_patches_per_image": 0,
+  "patch_indices_sha256": "070acb1458aaadf0621c30461ae6e99845ac5d7cb58df3cdef6d25d8f78e3cd7",
+  "training_manifest_sha256": "5050b494903ca706f377e19098d1aa0b8681236631abae965a9bb0d7dc4051c9",
+  "training_time_seconds": 17.33,
+  "peak_gpu_memory_mb": 748.04,
+  "device": "cuda"
+}

@@ -1,0 +1,46 @@
+﻿Collecting environment information...
+PyTorch version: 2.14.1+cu126
+Is debug build: False
+CUDA used to build PyTorch: 12.6
+ROCM used to build PyTorch: N/A
+
+OS: Microsoft Windows 10 Home Single Language (10.0.19045 64 bit)
+GCC version: Could not collect
+Clang version: Could not collect
+CMake version: Could not collect
+Libc version: N/A
+
+Python version: 3.12.7 (tags/v3.12.7:0b05ead, Oct  1 2024, 03:06:41) [MSC v.1941 64 bit (AMD64)] (64-bit runtime)
+Python platform: Windows-10-10.0.19045-SP0
+Is CUDA available: True
+CUDA runtime version: Could not collect
+CUDA_MODULE_LOADING set to: 
+GPU models and configuration: GPU 0: NVIDIA GeForce RTX 3060 Laptop GPU
+Nvidia driver version: Could not collect
+cuDNN version: Could not collect
+Is XPU available: False
+HIP runtime version: N/A
+MIOpen runtime version: N/A
+Is XNNPACK available: False
+Caching allocator config: N/A
+
+CPU:
+Name: 11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz
+Manufacturer: GenuineIntel
+Family: 198
+Architecture: 9
+ProcessorType: 3
+DeviceID: CPU0
+CurrentClockSpeed: 2304
+MaxClockSpeed: 2304
+L2CacheSize: 10240
+L2CacheSpeed: None
+Revision: None
+
+Versions of relevant libraries:
+[pip3] numpy==2.5.2
+[pip3] pytorch-lightning==2.6.6
+[pip3] torch==2.14.1+cu126
+[pip3] torchmetrics==1.9.0
+[pip3] torchvision==0.29.1+cu126
+[conda] Could not collect

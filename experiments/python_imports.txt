@@ -1,0 +1,836 @@
+﻿
+src\analyze_calibrated_failure_cases.py:2:import gc
+src\analyze_calibrated_failure_cases.py:3:import json
+src\analyze_calibrated_failure_cases.py:5:import numpy as np
+src\analyze_calibrated_failure_cases.py:6:import pandas as pd
+src\analyze_calibrated_failure_cases.py:7:import torch
+src\analyze_calibrated_failure_cases.py:8:import matplotlib.pyplot as plt
+src\analyze_calibrated_failure_cases.py:10:from PIL import Image
+src\analyze_calibrated_failure_cases.py:12:from evaluate_multicategory_test import (
+src\analyze_calibrated_failure_cases.py:21:from evaluate_padim_test import load_padim
+src\analyze_controlled_failure_cases.py:1:import gc, hashlib, json
+src\analyze_controlled_failure_cases.py:2:import numpy as np
+src\analyze_controlled_failure_cases.py:3:import pandas as pd
+src\analyze_controlled_failure_cases.py:4:import torch
+src\analyze_controlled_failure_cases.py:5:import matplotlib
+src\analyze_controlled_failure_cases.py:7:import matplotlib.pyplot as plt
+src\analyze_controlled_failure_cases.py:8:from PIL import Image
+src\analyze_controlled_failure_cases.py:9:from controlled_common import ROOT, OUT, COUNTS,
+ get_model_configs, load_model, load_test_samples, load_mask, predict
+src\analyze_failure_cases.py:2:from pathlib import Path
+src\analyze_failure_cases.py:3:import csv
+src\analyze_failure_cases.py:4:import json
+src\analyze_failure_cases.py:6:import numpy as np
+src\analyze_failure_cases.py:7:import pandas as pd
+src\analyze_failure_cases.py:8:import torch
+src\analyze_failure_cases.py:9:import matplotlib.pyplot as plt
+src\analyze_failure_cases.py:11:from PIL import Image
+src\analyze_failure_cases.py:12:from torchvision.transforms import v2
+src\analyze_failure_cases.py:13:from anomalib.models import Patchcore
+src\analyze_hard_thresholds.py:2:from pathlib import Path
+src\analyze_hard_thresholds.py:4:import matplotlib.pyplot as plt
+src\analyze_hard_thresholds.py:5:import numpy as np
+src\analyze_hard_thresholds.py:6:import pandas as pd
+src\analyze_hard_thresholds.py:8:from sklearn.metrics import (
+src\analyze_lighting_thresholds.py:2:from pathlib import Path
+src\analyze_lighting_thresholds.py:3:import csv
+src\analyze_lighting_thresholds.py:5:import numpy as np
+src\analyze_lighting_thresholds.py:6:from sklearn.metrics import (
+src\analyze_recall_problem.py:2:from pathlib import Path
+src\analyze_recall_problem.py:4:import numpy as np
+src\analyze_recall_problem.py:5:import pandas as pd
+src\analyze_recall_problem.py:6:import matplotlib.pyplot as plt
+src\analyze_recall_problem.py:8:from sklearn.metrics import (
+src\analyze_score_distributions.py:2:from pathlib import Path
+src\analyze_score_distributions.py:4:import numpy as np
+src\analyze_score_distributions.py:5:import pandas as pd
+src\analyze_score_distributions.py:6:import matplotlib.pyplot as plt
+src\analyze_score_distributions.py:8:from sklearn.metrics import roc_auc_score
+src\analyze_validation_scores.py:2:from pathlib import Path
+src\analyze_validation_scores.py:3:import csv
+src\analyze_validation_scores.py:5:import numpy as np
+src\analyze_validation_scores.py:6:from sklearn.metrics import (
+src\benchmark_controlled_models.py:1:import gc
+src\benchmark_controlled_models.py:2:import hashlib
+src\benchmark_controlled_models.py:3:import time
+src\benchmark_controlled_models.py:4:import numpy as np
+src\benchmark_controlled_models.py:5:import pandas as pd
+src\benchmark_controlled_models.py:6:import torch
+src\benchmark_controlled_models.py:7:from PIL import Image
+src\benchmark_controlled_models.py:8:from controlled_common import ROOT, OUT, DEVICE, get_
+model_configs, load_model, load_validation_samples, preprocess
+src\benchmark_exploratory_models.py:1:import gc
+src\benchmark_exploratory_models.py:2:import time
+src\benchmark_exploratory_models.py:3:import numpy as np
+src\benchmark_exploratory_models.py:4:import pandas as pd
+src\benchmark_exploratory_models.py:5:import torch
+src\benchmark_exploratory_models.py:6:from PIL import Image
+src\benchmark_exploratory_models.py:7:from controlled_common import OUT, DEVICE, load_vali
+dation_samples, preprocess
+src\benchmark_exploratory_models.py:8:from evaluate_efficientad_severity import load_effic
+ient, transform, BASE as EFFICIENT
+src\benchmark_exploratory_models.py:9:from calibrate_tiled_patchcore import load_tiled, BA
+SE as TILED
+src\benchmark_exploratory_models.py:10:from inspect_tiled_images import extract_tiles
+src\benchmark_extra_models.py:2:import gc
+src\benchmark_extra_models.py:4:import pandas as pd
+src\benchmark_extra_models.py:5:import torch
+src\benchmark_extra_models.py:7:import benchmark_models as bm
+src\benchmark_extra_models.py:8:import evaluate_patchcore_resolution384 as eval384
+src\benchmark_models.py:2:import gc
+src\benchmark_models.py:3:import time
+src\benchmark_models.py:4:import platform
+src\benchmark_models.py:6:import numpy as np
+src\benchmark_models.py:7:import pandas as pd
+src\benchmark_models.py:8:import torch
+src\benchmark_models.py:10:from PIL import Image
+src\benchmark_models.py:12:from evaluate_multicategory_test import (
+src\benchmark_models.py:20:from evaluate_padim_test import load_padim
+src\benchmark_pcb1_extra_models.py:1:import gc
+src\benchmark_pcb1_extra_models.py:2:import hashlib
+src\benchmark_pcb1_extra_models.py:3:import time
+src\benchmark_pcb1_extra_models.py:4:import numpy as np
+src\benchmark_pcb1_extra_models.py:5:import pandas as pd
+src\benchmark_pcb1_extra_models.py:6:import torch
+src\benchmark_pcb1_extra_models.py:7:from PIL import Image
+src\benchmark_pcb1_extra_models.py:8:from controlled_common import ROOT, OUT, DEVICE, Mode
+lConfig, load_model, load_validation_samples, preprocess
+src\benchmark_regional_patchcore.py:1:import gc
+src\benchmark_regional_patchcore.py:2:import hashlib
+src\benchmark_regional_patchcore.py:3:import time
+src\benchmark_regional_patchcore.py:4:import numpy as np
+src\benchmark_regional_patchcore.py:5:import pandas as pd
+src\benchmark_regional_patchcore.py:6:import torch
+src\benchmark_regional_patchcore.py:7:from PIL import Image
+src\benchmark_regional_patchcore.py:8:from controlled_common import ROOT, OUT, DEVICE, Mod
+elConfig, load_model, load_validation_samples, preprocess
+src\calibrate_controlled_thresholds.py:1:import gc
+src\calibrate_controlled_thresholds.py:2:import hashlib
+src\calibrate_controlled_thresholds.py:3:import numpy as np
+src\calibrate_controlled_thresholds.py:4:import pandas as pd
+src\calibrate_controlled_thresholds.py:5:import torch
+src\calibrate_controlled_thresholds.py:6:from controlled_common import OUT, ROOT, DEVICE, 
+COUNTS, get_model_configs, load_model, load_validation_samples, predict
+src\calibrate_extra_models.py:2:from pathlib import Path
+src\calibrate_extra_models.py:3:import gc
+src\calibrate_extra_models.py:5:import numpy as np
+src\calibrate_extra_models.py:6:import pandas as pd
+src\calibrate_extra_models.py:7:import torch
+src\calibrate_extra_models.py:9:from sklearn.metrics import (
+src\calibrate_extra_models.py:20:import evaluate_patchcore_bank8192 as eval256
+src\calibrate_extra_models.py:21:import evaluate_patchcore_resolution384 as eval384
+src\calibrate_pcb1_extra_models.py:1:import gc
+src\calibrate_pcb1_extra_models.py:2:import hashlib
+src\calibrate_pcb1_extra_models.py:3:import json
+src\calibrate_pcb1_extra_models.py:4:import numpy as np
+src\calibrate_pcb1_extra_models.py:5:import pandas as pd
+src\calibrate_pcb1_extra_models.py:6:import torch
+src\calibrate_pcb1_extra_models.py:7:from controlled_common import OUT, ROOT, DEVICE, Mode
+lConfig, load_model, load_validation_samples, predict
+src\calibrate_regional_patchcore.py:2:import hashlib
+src\calibrate_regional_patchcore.py:3:import json
+src\calibrate_regional_patchcore.py:4:import csv
+src\calibrate_regional_patchcore.py:6:import numpy as np
+src\calibrate_regional_patchcore.py:7:import pandas as pd
+src\calibrate_regional_patchcore.py:8:import torch
+src\calibrate_regional_patchcore.py:10:from controlled_common import (
+src\calibrate_thresholds.py:2:import csv
+src\calibrate_thresholds.py:3:import gc
+src\calibrate_thresholds.py:5:import numpy as np
+src\calibrate_thresholds.py:6:import pandas as pd
+src\calibrate_thresholds.py:7:import torch
+src\calibrate_thresholds.py:9:from evaluate_multicategory_test import (
+src\calibrate_thresholds.py:18:from evaluate_padim_test import load_padim
+src\calibrate_tiled_patchcore.py:1:import csv
+src\calibrate_tiled_patchcore.py:2:import gc
+src\calibrate_tiled_patchcore.py:3:import hashlib
+src\calibrate_tiled_patchcore.py:4:import json
+src\calibrate_tiled_patchcore.py:5:from pathlib import Path
+src\calibrate_tiled_patchcore.py:7:import numpy as np
+src\calibrate_tiled_patchcore.py:8:import pandas as pd
+src\calibrate_tiled_patchcore.py:9:import torch
+src\calibrate_tiled_patchcore.py:10:from PIL import Image
+src\calibrate_tiled_patchcore.py:11:import inspect_tiled_images as tiling
+src\calibrate_tiled_patchcore.py:12:from controlled_common import (OUT, SPLITS_PATH, Model
+Config, load_model,
+src\compare_patchcore_models.py:2:from pathlib import Path
+src\compare_patchcore_models.py:3:import csv
+src\compare_patchcore_models.py:5:import numpy as np
+src\compare_patchcore_models.py:6:import torch
+src\compare_patchcore_models.py:7:from PIL import Image
+src\compare_patchcore_models.py:8:from torchvision.transforms import v2
+src\compare_patchcore_models.py:9:from sklearn.metrics import roc_auc_score
+src\compare_patchcore_models.py:11:from anomalib.models import Patchcore
+src\controlled_common.py:1:from pathlib import Path
+src\controlled_common.py:2:from dataclasses import dataclass
+src\controlled_common.py:3:from functools import lru_cache
+src\controlled_common.py:4:import csv
+src\controlled_common.py:5:import numpy as np
+src\controlled_common.py:6:import torch
+src\controlled_common.py:7:from PIL import Image
+src\controlled_common.py:8:from torchvision.transforms import v2, InterpolationMode
+src\controlled_common.py:9:from anomalib.models import Patchcore, Padim
+src\controlled_lighting.py:1:import numpy as np
+src\controlled_lighting.py:2:from PIL import Image, ImageEnhance
+src\controlled_lighting.py:3:from torchvision.transforms import v2, InterpolationMode
+src\data_analysis.py:2:from pathlib import Path
+src\data_analysis.py:3:import csv
+src\data_analysis.py:4:from collections import Counter
+src\diagnose_surface_anomaly_maps.py:1:from pathlib import Path
+src\diagnose_surface_anomaly_maps.py:2:import gc
+src\diagnose_surface_anomaly_maps.py:3:import hashlib
+src\diagnose_surface_anomaly_maps.py:4:import numpy as np
+src\diagnose_surface_anomaly_maps.py:5:import pandas as pd
+src\diagnose_surface_anomaly_maps.py:6:import torch
+src\diagnose_surface_anomaly_maps.py:7:from PIL import Image
+src\diagnose_surface_anomaly_maps.py:8:from controlled_common import ROOT, OUT, VISA_ROOT,
+ get_model_configs, get_pcb1_extra_configs, load_model, predict, load_validation_samples
+src\evaluate_ablation.py:2:from pathlib import Path
+src\evaluate_ablation.py:3:import csv
+src\evaluate_ablation.py:4:import gc
+src\evaluate_ablation.py:6:import numpy as np
+src\evaluate_ablation.py:7:import pandas as pd
+src\evaluate_ablation.py:8:import torch
+src\evaluate_ablation.py:10:from PIL import Image
+src\evaluate_ablation.py:11:from torchvision.transforms import v2
+src\evaluate_ablation.py:12:from anomalib.models import Patchcore
+src\evaluate_ablation.py:14:from sklearn.metrics import (
+src\evaluate_adaptive_scoring.py:1:import gc
+src\evaluate_adaptive_scoring.py:2:import hashlib
+src\evaluate_adaptive_scoring.py:3:import json
+src\evaluate_adaptive_scoring.py:4:import numpy as np
+src\evaluate_adaptive_scoring.py:5:import pandas as pd
+src\evaluate_adaptive_scoring.py:6:import torch
+src\evaluate_adaptive_scoring.py:7:from scipy.ndimage import gaussian_filter, label
+src\evaluate_adaptive_scoring.py:8:from sklearn.metrics import roc_auc_score, average_prec
+ision_score
+src\evaluate_adaptive_scoring.py:9:from controlled_common import ROOT, OUT, VISA_ROOT, get
+_all_model_configs, load_model, predict, load_validation_samples
+src\evaluate_calibrated_thresholds.py:2:from pathlib import Path
+src\evaluate_calibrated_thresholds.py:4:import numpy as np
+src\evaluate_calibrated_thresholds.py:5:import pandas as pd
+src\evaluate_calibrated_thresholds.py:7:from sklearn.metrics import (
+src\evaluate_controlled_ablation.py:2:from pathlib import Path
+src\evaluate_controlled_ablation.py:3:import csv
+src\evaluate_controlled_ablation.py:4:import gc
+src\evaluate_controlled_ablation.py:6:import numpy as np
+src\evaluate_controlled_ablation.py:7:import pandas as pd
+src\evaluate_controlled_ablation.py:8:import torch
+src\evaluate_controlled_ablation.py:10:from PIL import Image
+src\evaluate_controlled_ablation.py:11:from torchvision.transforms import v2, Interpolatio
+nMode
+src\evaluate_controlled_ablation.py:12:from anomalib.models import Patchcore
+src\evaluate_controlled_ablation.py:14:from sklearn.metrics import (
+src\evaluate_controlled_robustness.py:1:import gc
+src\evaluate_controlled_robustness.py:2:import json
+src\evaluate_controlled_robustness.py:3:import time
+src\evaluate_controlled_robustness.py:4:from controlled_lighting import CONDITIONS, KNOWN,
+ apply_lighting
+src\evaluate_controlled_robustness.py:5:from controlled_common import preprocess
+src\evaluate_controlled_robustness.py:6:import hashlib
+src\evaluate_controlled_robustness.py:7:import numpy as np
+src\evaluate_controlled_robustness.py:8:import pandas as pd
+src\evaluate_controlled_robustness.py:9:import torch
+src\evaluate_controlled_robustness.py:10:from PIL import Image
+src\evaluate_controlled_robustness.py:11:from sklearn.metrics import roc_auc_score, averag
+e_precision_score, confusion_matrix
+src\evaluate_controlled_robustness.py:12:from controlled_common import OUT, ROOT, DEVICE, 
+COUNTS, get_model_configs, load_model, load_test_samples, load_mask, predict
+src\evaluate_controlled_test.py:1:import gc
+src\evaluate_controlled_test.py:2:import hashlib
+src\evaluate_controlled_test.py:3:import numpy as np
+src\evaluate_controlled_test.py:4:import pandas as pd
+src\evaluate_controlled_test.py:5:import torch
+src\evaluate_controlled_test.py:6:from PIL import Image
+src\evaluate_controlled_test.py:7:from sklearn.metrics import roc_auc_score, average_preci
+sion_score, confusion_matrix
+src\evaluate_controlled_test.py:8:from controlled_common import OUT, ROOT, DEVICE, COUNTS,
+ get_model_configs, load_model, load_test_samples, load_mask, predict
+src\evaluate_efficientad_severity.py:1:import gc
+src\evaluate_efficientad_severity.py:2:import hashlib
+src\evaluate_efficientad_severity.py:3:import numpy as np
+src\evaluate_efficientad_severity.py:4:import pandas as pd
+src\evaluate_efficientad_severity.py:5:import torch
+src\evaluate_efficientad_severity.py:6:from PIL import Image
+src\evaluate_efficientad_severity.py:7:from sklearn.metrics import roc_auc_score
+src\evaluate_efficientad_severity.py:8:from controlled_common import ROOT, OUT, VISA_ROOT,
+ load_validation_samples, load_mask
+src\evaluate_efficientad_severity.py:9:import json
+src\evaluate_efficientad_severity.py:10:from anomalib.models import EfficientAd
+src\evaluate_efficientad_severity.py:11:from torchvision.transforms import v2
+src\evaluate_efficientad_severity.py:12:from train_efficientad import CategoryDataset
+src\evaluate_exploratory_real_test.py:1:import csv, gc
+src\evaluate_exploratory_real_test.py:2:import numpy as np
+src\evaluate_exploratory_real_test.py:3:import pandas as pd
+src\evaluate_exploratory_real_test.py:4:import torch
+src\evaluate_exploratory_real_test.py:5:from PIL import Image
+src\evaluate_exploratory_real_test.py:6:from sklearn.metrics import roc_auc_score, average
+_precision_score, confusion_matrix
+src\evaluate_exploratory_real_test.py:7:from controlled_common import OUT, SPLITS_PATH, lo
+ad_test_samples, load_mask
+src\evaluate_exploratory_real_test.py:8:from evaluate_efficientad_severity import load_eff
+icient, predict_efficient
+src\evaluate_exploratory_real_test.py:9:from calibrate_tiled_patchcore import load_tiled, 
+predict_tiled, BASE as TILED
+src\evaluate_hard_synthetic_anomalies.py:2:from pathlib import Path
+src\evaluate_hard_synthetic_anomalies.py:3:import csv
+src\evaluate_hard_synthetic_anomalies.py:5:import numpy as np
+src\evaluate_hard_synthetic_anomalies.py:6:import torch
+src\evaluate_hard_synthetic_anomalies.py:7:from PIL import Image
+src\evaluate_hard_synthetic_anomalies.py:8:from sklearn.metrics import (
+src\evaluate_hard_synthetic_anomalies.py:15:from torchvision.transforms import v2
+src\evaluate_hard_synthetic_anomalies.py:16:from anomalib.models import Patchcore
+src\evaluate_lighting_robustness.py:2:from pathlib import Path
+src\evaluate_lighting_robustness.py:3:import csv
+src\evaluate_lighting_robustness.py:4:import json
+src\evaluate_lighting_robustness.py:6:import numpy as np
+src\evaluate_lighting_robustness.py:7:import torch
+src\evaluate_lighting_robustness.py:8:from PIL import Image, ImageEnhance
+src\evaluate_lighting_robustness.py:9:from torchvision.transforms import v2
+src\evaluate_lighting_robustness.py:10:from sklearn.metrics import roc_auc_score
+src\evaluate_lighting_robustness.py:12:from anomalib.models import Patchcore
+src\evaluate_multicategory_test.py:1:from pathlib import Path
+src\evaluate_multicategory_test.py:2:import argparse
+src\evaluate_multicategory_test.py:3:import csv
+src\evaluate_multicategory_test.py:5:import numpy as np
+src\evaluate_multicategory_test.py:6:import pandas as pd
+src\evaluate_multicategory_test.py:7:import torch
+src\evaluate_multicategory_test.py:9:from PIL import Image
+src\evaluate_multicategory_test.py:10:from torchvision.transforms import v2
+src\evaluate_multicategory_test.py:11:from anomalib.models import Patchcore
+src\evaluate_multicategory_test.py:13:from sklearn.metrics import (
+src\evaluate_padim_test.py:2:import argparse
+src\evaluate_padim_test.py:3:from pathlib import Path
+src\evaluate_padim_test.py:5:import numpy as np
+src\evaluate_padim_test.py:6:import pandas as pd
+src\evaluate_padim_test.py:7:import torch
+src\evaluate_padim_test.py:9:from anomalib.models import Padim
+src\evaluate_padim_test.py:10:from sklearn.metrics import roc_auc_score, average_precision
+_score
+src\evaluate_padim_test.py:12:from evaluate_multicategory_test import (
+src\evaluate_patchcore_bank8192.py:1:from pathlib import Path
+src\evaluate_patchcore_bank8192.py:2:import argparse
+src\evaluate_patchcore_bank8192.py:3:import csv
+src\evaluate_patchcore_bank8192.py:5:import numpy as np
+src\evaluate_patchcore_bank8192.py:6:import pandas as pd
+src\evaluate_patchcore_bank8192.py:7:import torch
+src\evaluate_patchcore_bank8192.py:9:from PIL import Image
+src\evaluate_patchcore_bank8192.py:10:from torchvision.transforms import v2
+src\evaluate_patchcore_bank8192.py:11:from anomalib.models import Patchcore
+src\evaluate_patchcore_bank8192.py:13:from sklearn.metrics import (
+src\evaluate_patchcore_resolution384.py:1:from pathlib import Path
+src\evaluate_patchcore_resolution384.py:2:import argparse
+src\evaluate_patchcore_resolution384.py:3:import csv
+src\evaluate_patchcore_resolution384.py:5:import numpy as np
+src\evaluate_patchcore_resolution384.py:6:import pandas as pd
+src\evaluate_patchcore_resolution384.py:7:import torch
+src\evaluate_patchcore_resolution384.py:9:from PIL import Image
+src\evaluate_patchcore_resolution384.py:10:from torchvision.transforms import v2
+src\evaluate_patchcore_resolution384.py:11:from anomalib.models import Patchcore
+src\evaluate_patchcore_resolution384.py:13:from sklearn.metrics import (
+src\evaluate_patchcore_resolution384_patch256.py:1:from pathlib import Path
+src\evaluate_patchcore_resolution384_patch256.py:2:import argparse
+src\evaluate_patchcore_resolution384_patch256.py:3:import csv
+src\evaluate_patchcore_resolution384_patch256.py:5:import numpy as np
+src\evaluate_patchcore_resolution384_patch256.py:6:import pandas as pd
+src\evaluate_patchcore_resolution384_patch256.py:7:import torch
+src\evaluate_patchcore_resolution384_patch256.py:9:from PIL import Image
+src\evaluate_patchcore_resolution384_patch256.py:10:from torchvision.transforms import v2
+src\evaluate_patchcore_resolution384_patch256.py:11:from anomalib.models import Patchcore
+src\evaluate_patchcore_resolution384_patch256.py:13:from sklearn.metrics import (
+src\evaluate_pcb1_extra_models.py:1:import gc
+src\evaluate_pcb1_extra_models.py:2:import hashlib
+src\evaluate_pcb1_extra_models.py:3:import numpy as np
+src\evaluate_pcb1_extra_models.py:4:import pandas as pd
+src\evaluate_pcb1_extra_models.py:5:import torch
+src\evaluate_pcb1_extra_models.py:6:from PIL import Image
+src\evaluate_pcb1_extra_models.py:7:from sklearn.metrics import roc_auc_score, average_pre
+cision_score, confusion_matrix
+src\evaluate_pcb1_extra_models.py:8:from controlled_common import OUT, ROOT, DEVICE, COUNT
+S, ModelConfig, load_model, load_test_samples, load_mask, predict
+src\evaluate_pixel_auroc.py:2:from pathlib import Path
+src\evaluate_pixel_auroc.py:3:import csv
+src\evaluate_pixel_auroc.py:5:import numpy as np
+src\evaluate_pixel_auroc.py:6:import torch
+src\evaluate_pixel_auroc.py:7:from PIL import Image
+src\evaluate_pixel_auroc.py:8:from torchvision.transforms import v2
+src\evaluate_pixel_auroc.py:9:from sklearn.metrics import roc_auc_score
+src\evaluate_pixel_auroc.py:11:from anomalib.models import Patchcore
+src\evaluate_real_lighting_robustness.py:2:import argparse
+src\evaluate_real_lighting_robustness.py:3:import gc
+src\evaluate_real_lighting_robustness.py:4:import json
+src\evaluate_real_lighting_robustness.py:5:import time
+src\evaluate_real_lighting_robustness.py:7:import numpy as np
+src\evaluate_real_lighting_robustness.py:8:import pandas as pd
+src\evaluate_real_lighting_robustness.py:9:import torch
+src\evaluate_real_lighting_robustness.py:11:from PIL import Image
+src\evaluate_real_lighting_robustness.py:13:from sklearn.metrics import (
+src\evaluate_real_lighting_robustness.py:24:from evaluate_multicategory_test import (
+src\evaluate_real_lighting_robustness.py:33:from evaluate_padim_test import load_padim
+src\evaluate_real_lighting_robustness.py:35:from evaluate_lighting_robustness import (
+src\evaluate_real_visa_test.py:2:from pathlib import Path
+src\evaluate_real_visa_test.py:3:import csv
+src\evaluate_real_visa_test.py:5:import numpy as np
+src\evaluate_real_visa_test.py:6:import pandas as pd
+src\evaluate_real_visa_test.py:7:import torch
+src\evaluate_real_visa_test.py:9:from PIL import Image
+src\evaluate_real_visa_test.py:10:from torchvision.transforms import v2
+src\evaluate_real_visa_test.py:11:from anomalib.models import Patchcore
+src\evaluate_real_visa_test.py:13:from sklearn.metrics import (
+src\evaluate_regional_severity.py:2:import hashlib
+src\evaluate_regional_severity.py:4:import numpy as np
+src\evaluate_regional_severity.py:5:import pandas as pd
+src\evaluate_regional_severity.py:6:import torch
+src\evaluate_regional_severity.py:7:from PIL import Image
+src\evaluate_regional_severity.py:8:from sklearn.metrics import roc_auc_score
+src\evaluate_regional_severity.py:10:from controlled_common import (
+src\evaluate_regional_test.py:1:import hashlib
+src\evaluate_regional_test.py:2:import csv
+src\evaluate_regional_test.py:3:import numpy as np
+src\evaluate_regional_test.py:4:import pandas as pd
+src\evaluate_regional_test.py:5:from PIL import Image
+src\evaluate_regional_test.py:6:from sklearn.metrics import roc_auc_score, average_precisi
+on_score, confusion_matrix
+src\evaluate_regional_test.py:7:from controlled_common import OUT, ROOT, COUNTS, ModelConf
+ig, load_model, load_test_samples, load_mask, predict, SPLITS_PATH
+src\evaluate_surface_severity_pilot.py:2:import gc
+src\evaluate_surface_severity_pilot.py:3:import hashlib
+src\evaluate_surface_severity_pilot.py:5:import numpy as np
+src\evaluate_surface_severity_pilot.py:6:import pandas as pd
+src\evaluate_surface_severity_pilot.py:7:import torch
+src\evaluate_surface_severity_pilot.py:8:from sklearn.metrics import roc_auc_score
+src\evaluate_surface_severity_pilot.py:10:from controlled_common import (
+src\evaluate_synthetic_anomalies.py:2:from pathlib import Path
+src\evaluate_synthetic_anomalies.py:3:import csv
+src\evaluate_synthetic_anomalies.py:4:import statistics
+src\evaluate_synthetic_anomalies.py:6:import torch
+src\evaluate_synthetic_anomalies.py:7:from PIL import Image
+src\evaluate_synthetic_anomalies.py:8:from torchvision.transforms import v2
+src\evaluate_synthetic_anomalies.py:9:from anomalib.models import Patchcore
+src\evaluate_tiled_severity.py:1:import gc
+src\evaluate_tiled_severity.py:2:import hashlib
+src\evaluate_tiled_severity.py:3:import numpy as np
+src\evaluate_tiled_severity.py:4:import pandas as pd
+src\evaluate_tiled_severity.py:5:import torch
+src\evaluate_tiled_severity.py:6:from PIL import Image
+src\evaluate_tiled_severity.py:7:from sklearn.metrics import roc_auc_score
+src\evaluate_tiled_severity.py:8:from controlled_common import ROOT, OUT, VISA_ROOT, load_
+validation_samples, load_mask
+src\evaluate_tiled_severity.py:9:from calibrate_tiled_patchcore import BASE, load_tiled, p
+redict_tiled
+src\evaluate_unseen_lighting.py:2:import argparse
+src\evaluate_unseen_lighting.py:3:import gc
+src\evaluate_unseen_lighting.py:4:import json
+src\evaluate_unseen_lighting.py:5:import time
+src\evaluate_unseen_lighting.py:7:import numpy as np
+src\evaluate_unseen_lighting.py:8:import pandas as pd
+src\evaluate_unseen_lighting.py:9:import torch
+src\evaluate_unseen_lighting.py:11:from PIL import Image, ImageEnhance
+src\evaluate_unseen_lighting.py:13:from sklearn.metrics import (
+src\evaluate_unseen_lighting.py:24:from evaluate_multicategory_test import (
+src\evaluate_unseen_lighting.py:33:from evaluate_padim_test import load_padim
+src\evaluate_unseen_lighting.py:35:from evaluate_lighting_robustness import (
+src\finalize_efficientad_checkpoint.py:1:import csv
+src\finalize_efficientad_checkpoint.py:2:import hashlib
+src\finalize_efficientad_checkpoint.py:3:import json
+src\finalize_efficientad_checkpoint.py:4:import time
+src\finalize_efficientad_checkpoint.py:5:import torch
+src\finalize_efficientad_checkpoint.py:6:from torch.utils.data import DataLoader
+src\finalize_efficientad_checkpoint.py:7:from anomalib.models import EfficientAd
+src\finalize_efficientad_checkpoint.py:8:from lightning.pytorch import seed_everything
+src\finalize_efficientad_checkpoint.py:9:from train_efficientad import CategoryDataset, RO
+OT, OUT, sha
+src\find_lighting_failures.py:2:from pathlib import Path
+src\find_lighting_failures.py:3:import csv
+src\generate_benchmark_figures.py:2:from pathlib import Path
+src\generate_benchmark_figures.py:4:import matplotlib.pyplot as plt
+src\generate_benchmark_figures.py:5:import numpy as np
+src\generate_benchmark_figures.py:6:import pandas as pd
+src\generate_classification_figures.py:2:from pathlib import Path
+src\generate_classification_figures.py:4:import numpy as np
+src\generate_classification_figures.py:5:import pandas as pd
+src\generate_classification_figures.py:6:import matplotlib.pyplot as plt
+src\generate_classification_figures.py:8:from sklearn.metrics import ConfusionMatrixDispla
+y
+src\generate_controlled_figures.py:1:from pathlib import Path
+src\generate_controlled_figures.py:2:import pandas as pd
+src\generate_controlled_figures.py:3:import numpy as np
+src\generate_controlled_figures.py:4:import matplotlib
+src\generate_controlled_figures.py:6:import matplotlib.pyplot as plt
+src\generate_controlled_synthetic.py:2:from pathlib import Path
+src\generate_controlled_synthetic.py:3:import csv
+src\generate_controlled_synthetic.py:4:import random
+src\generate_controlled_synthetic.py:6:import numpy as np
+src\generate_controlled_synthetic.py:7:from PIL import Image, ImageDraw, ImageFilter
+src\generate_controlled_synthetic.py:8:from torchvision.transforms import v2, Interpolatio
+nMode
+src\generate_extra_model_figures.py:2:from pathlib import Path
+src\generate_extra_model_figures.py:3:import json
+src\generate_extra_model_figures.py:5:import numpy as np
+src\generate_extra_model_figures.py:6:import pandas as pd
+src\generate_extra_model_figures.py:7:import matplotlib.pyplot as plt
+src\generate_finall_figures.py:1:from pathlib import Path
+src\generate_finall_figures.py:2:import pandas as pd
+src\generate_finall_figures.py:3:import matplotlib
+src\generate_finall_figures.py:5:import matplotlib.pyplot as plt
+src\generate_final_figures.py:2:from pathlib import Path
+src\generate_final_figures.py:4:import matplotlib
+src\generate_final_figures.py:7:import matplotlib.pyplot as plt
+src\generate_final_figures.py:8:import numpy as np
+src\generate_final_figures.py:9:import pandas as pd
+src\generate_hard_synthetic_anomalies.py:2:from pathlib import Path
+src\generate_hard_synthetic_anomalies.py:3:import csv
+src\generate_hard_synthetic_anomalies.py:4:import random
+src\generate_hard_synthetic_anomalies.py:6:import numpy as np
+src\generate_hard_synthetic_anomalies.py:7:from PIL import Image, ImageDraw, ImageFilter
+src\generate_model_comparison.py:2:from pathlib import Path
+src\generate_model_comparison.py:4:import matplotlib.pyplot as plt
+src\generate_model_comparison.py:5:import numpy as np
+src\generate_model_comparison.py:6:import pandas as pd
+src\generate_normal_samples.py:1:from pathlib import Path
+src\generate_normal_samples.py:3:import pandas as pd
+src\generate_normal_samples.py:4:from PIL import Image, ImageDraw
+src\generate_pcb1_extra_figures.py:1:from pathlib import Path
+src\generate_pcb1_extra_figures.py:2:import pandas as pd
+src\generate_pcb1_extra_figures.py:3:import numpy as np
+src\generate_pcb1_extra_figures.py:4:import matplotlib.pyplot as plt
+src\generate_pcb1_extra_figures2.py:1:from pathlib import Path
+src\generate_pcb1_extra_figures2.py:2:import pandas as pd
+src\generate_pcb1_extra_figures2.py:3:import numpy as np
+src\generate_pcb1_extra_figures2.py:4:import matplotlib.pyplot as plt
+src\generate_robustness_figures.py:2:from pathlib import Path
+src\generate_robustness_figures.py:4:import numpy as np
+src\generate_robustness_figures.py:5:import pandas as pd
+src\generate_robustness_figures.py:6:import matplotlib.pyplot as plt
+src\generate_score_diagnostics.py:1:from pathlib import Path
+src\generate_score_diagnostics.py:2:import numpy as np
+src\generate_score_diagnostics.py:3:import pandas as pd
+src\generate_score_diagnostics.py:4:import matplotlib
+src\generate_score_diagnostics.py:6:import matplotlib.pyplot as plt
+src\generate_score_diagnostics.py:7:from sklearn.metrics import roc_curve, precision_recal
+l_curve, roc_auc_score, average_precision_score
+src\generate_surface_defect_pilot.py:1:from pathlib import Path
+src\generate_surface_defect_pilot.py:2:import hashlib
+src\generate_surface_defect_pilot.py:3:import cv2
+src\generate_surface_defect_pilot.py:4:import numpy as np
+src\generate_surface_defect_pilot.py:5:import pandas as pd
+src\generate_surface_defect_pilot.py:6:from PIL import Image, ImageDraw, ImageOps
+src\generate_surface_defect_pilot.py:7:from inspect_synthetic_regions_v2 import regions
+src\generate_surface_severity_pilot.py:1:from pathlib import Path
+src\generate_surface_severity_pilot.py:2:import hashlib
+src\generate_surface_severity_pilot.py:3:import cv2
+src\generate_surface_severity_pilot.py:4:import numpy as np
+src\generate_surface_severity_pilot.py:5:import pandas as pd
+src\generate_surface_severity_pilot.py:6:from PIL import Image, ImageDraw, ImageOps
+src\generate_surface_severity_pilot.py:7:from inspect_synthetic_regions_v2 import regions
+src\generate_synthetic_anomalies.py:2:from pathlib import Path
+src\generate_synthetic_anomalies.py:3:import csv
+src\generate_synthetic_anomalies.py:4:import random
+src\generate_synthetic_anomalies.py:6:import numpy as np
+src\generate_synthetic_anomalies.py:7:from PIL import Image, ImageDraw
+src\generate_unseen_robustness_figures.py:2:from pathlib import Path
+src\generate_unseen_robustness_figures.py:4:import numpy as np
+src\generate_unseen_robustness_figures.py:5:import pandas as pd
+src\generate_unseen_robustness_figures.py:6:import matplotlib.pyplot as plt
+src\inspect_regional_patches.py:2:from pathlib import Path
+src\inspect_regional_patches.py:4:import cv2
+src\inspect_regional_patches.py:5:import numpy as np
+src\inspect_regional_patches.py:6:import pandas as pd
+src\inspect_regional_patches.py:7:from PIL import Image, ImageDraw
+src\inspect_sam_capsules.py:1:from pathlib import Path
+src\inspect_sam_capsules.py:2:import csv
+src\inspect_sam_capsules.py:3:import cv2
+src\inspect_sam_capsules.py:4:import numpy as np
+src\inspect_sam_capsules.py:5:import pandas as pd
+src\inspect_sam_capsules.py:6:import torch
+src\inspect_sam_capsules.py:7:from PIL import Image, ImageDraw
+src\inspect_sam_capsules.py:8:from segment_anything import sam_model_registry, SamAutomati
+cMaskGenerator
+src\inspect_sam_capsules_v2.py:1:from pathlib import Path
+src\inspect_sam_capsules_v2.py:2:import cv2
+src\inspect_sam_capsules_v2.py:3:import numpy as np
+src\inspect_sam_capsules_v2.py:4:import pandas as pd
+src\inspect_sam_capsules_v2.py:5:import torch
+src\inspect_sam_capsules_v2.py:6:from PIL import Image, ImageDraw
+src\inspect_sam_capsules_v2.py:7:from segment_anything import sam_model_registry, SamAutom
+aticMaskGenerator
+src\inspect_sam_capsules_v3.py:1:from pathlib import Path
+src\inspect_sam_capsules_v3.py:2:import argparse
+src\inspect_sam_capsules_v3.py:3:import cv2
+src\inspect_sam_capsules_v3.py:4:import numpy as np
+src\inspect_sam_capsules_v3.py:5:import pandas as pd
+src\inspect_sam_capsules_v3.py:6:import torch
+src\inspect_sam_capsules_v3.py:7:from PIL import Image, ImageDraw
+src\inspect_sam_capsules_v3.py:8:from segment_anything import sam_model_registry, SamAutom
+aticMaskGenerator
+src\inspect_surface_defect_pilot.py:1:from pathlib import Path
+src\inspect_surface_defect_pilot.py:2:import hashlib
+src\inspect_surface_defect_pilot.py:3:import numpy as np
+src\inspect_surface_defect_pilot.py:4:import pandas as pd
+src\inspect_surface_defect_pilot.py:5:from PIL import Image, ImageDraw, ImageOps
+src\inspect_synthetic_regions.py:1:from pathlib import Path
+src\inspect_synthetic_regions.py:2:import cv2
+src\inspect_synthetic_regions.py:3:import numpy as np
+src\inspect_synthetic_regions.py:4:import pandas as pd
+src\inspect_synthetic_regions.py:5:from PIL import Image, ImageDraw
+src\inspect_synthetic_regions_v2.py:1:from pathlib import Path
+src\inspect_synthetic_regions_v2.py:2:import cv2
+src\inspect_synthetic_regions_v2.py:3:import numpy as np
+src\inspect_synthetic_regions_v2.py:4:import pandas as pd
+src\inspect_synthetic_regions_v2.py:5:from PIL import Image, ImageDraw
+src\inspect_tiled_images.py:2:from pathlib import Path
+src\inspect_tiled_images.py:3:import csv
+src\inspect_tiled_images.py:4:import math
+src\inspect_tiled_images.py:6:import numpy as np
+src\inspect_tiled_images.py:7:import matplotlib.pyplot as plt
+src\inspect_tiled_images.py:9:from PIL import Image
+src\inspect_tiled_images.py:10:from matplotlib.patches import Rectangle
+src\prepare_patchcore_data.py:2:from pathlib import Path
+src\prepare_patchcore_data.py:3:import csv
+src\prepare_patchcore_data.py:4:import os
+src\prepare_patchcore_data.py:5:import shutil
+src\prepare_splits.py:2:from pathlib import Path
+src\prepare_splits.py:3:import csv
+src\prepare_splits.py:4:import random
+src\prepare_splits.py:5:from collections import Counter
+src\save_controlled_manual_analysis.py:1:from pathlib import Path
+src\save_controlled_manual_analysis.py:2:import json
+src\save_controlled_manual_analysis.py:3:import pandas as pd
+src\save_manual_failure_analysis.py:1:import json
+src\save_manual_failure_analysis.py:2:from pathlib import Path
+src\save_manual_failure_analysis.py:3:import pandas as pd
+src\summarize_controlled_robustness.py:1:from pathlib import Path
+src\summarize_controlled_robustness.py:2:import pandas as pd
+src\summarize_controlled_robustness.py:3:import numpy as np
+src\summarize_controlled_seeds.py:1:from pathlib import Path
+src\summarize_controlled_seeds.py:2:import pandas as pd
+src\summarize_controlled_seeds.py:3:import numpy as np
+src\summarize_robustness.py:2:from pathlib import Path
+src\summarize_robustness.py:3:import json
+src\summarize_robustness.py:5:import numpy as np
+src\summarize_robustness.py:6:import pandas as pd
+src\summarize_unseen_robustness.py:2:from pathlib import Path
+src\summarize_unseen_robustness.py:3:import json
+src\summarize_unseen_robustness.py:5:import numpy as np
+src\summarize_unseen_robustness.py:6:import pandas as pd
+src\train_controlled_extra_models.py:1:from pathlib import Path
+src\train_controlled_extra_models.py:2:import argparse
+src\train_controlled_extra_models.py:3:import csv
+src\train_controlled_extra_models.py:4:import hashlib
+src\train_controlled_extra_models.py:5:import json
+src\train_controlled_extra_models.py:6:import random
+src\train_controlled_extra_models.py:7:import time
+src\train_controlled_extra_models.py:9:import numpy as np
+src\train_controlled_extra_models.py:10:import torch
+src\train_controlled_extra_models.py:11:from PIL import Image, ImageEnhance
+src\train_controlled_extra_models.py:12:from torchvision.transforms import v2, Interpolati
+onMode
+src\train_controlled_extra_models.py:13:from anomalib.models import Patchcore
+src\train_controlled_patchcore.py:1:from pathlib import Path
+src\train_controlled_patchcore.py:2:import argparse
+src\train_controlled_patchcore.py:3:import csv
+src\train_controlled_patchcore.py:4:import hashlib
+src\train_controlled_patchcore.py:5:import json
+src\train_controlled_patchcore.py:6:import random
+src\train_controlled_patchcore.py:7:import time
+src\train_controlled_patchcore.py:9:import numpy as np
+src\train_controlled_patchcore.py:10:import torch
+src\train_controlled_patchcore.py:11:from PIL import Image, ImageEnhance
+src\train_controlled_patchcore.py:12:from torchvision.transforms import v2, InterpolationM
+ode
+src\train_controlled_patchcore.py:13:from anomalib.models import Patchcore
+src\train_efficientad.py:1:from pathlib import Path
+src\train_efficientad.py:2:import argparse, csv, hashlib, json, time
+src\train_efficientad.py:3:import torch
+src\train_efficientad.py:4:from torch.utils.data import DataLoader
+src\train_efficientad.py:5:from anomalib.models import EfficientAd
+src\train_efficientad.py:6:from lightning.pytorch import seed_everything
+src\train_efficientad.py:7:from train_efficientad_smoke import NormalDataset, ROOT
+src\train_efficientad.py:8:from PIL import Image
+src\train_efficientad.py:9:from torchvision.transforms import v2
+src\train_efficientad_smoke.py:1:from pathlib import Path
+src\train_efficientad_smoke.py:2:import csv
+src\train_efficientad_smoke.py:3:import time
+src\train_efficientad_smoke.py:4:import json
+src\train_efficientad_smoke.py:5:import torch
+src\train_efficientad_smoke.py:6:from PIL import Image
+src\train_efficientad_smoke.py:7:from torch.utils.data import Dataset, DataLoader
+src\train_efficientad_smoke.py:8:from torchvision.transforms import v2
+src\train_efficientad_smoke.py:9:from anomalib.models import EfficientAd
+src\train_efficientad_smoke.py:10:from lightning.pytorch import seed_everything
+src\train_lighting_ablation.py:2:from pathlib import Path
+src\train_lighting_ablation.py:3:import csv
+src\train_lighting_ablation.py:4:import json
+src\train_lighting_ablation.py:5:import random
+src\train_lighting_ablation.py:6:import time
+src\train_lighting_ablation.py:8:import numpy as np
+src\train_lighting_ablation.py:9:import torch
+src\train_lighting_ablation.py:11:from PIL import Image, ImageEnhance
+src\train_lighting_ablation.py:12:from torchvision.transforms import v2
+src\train_lighting_ablation.py:13:from anomalib.models import Patchcore
+src\train_lighting_patchcore.py:2:from pathlib import Path
+src\train_lighting_patchcore.py:3:import json
+src\train_lighting_patchcore.py:4:import random
+src\train_lighting_patchcore.py:5:import time
+src\train_lighting_patchcore.py:6:import argparse
+src\train_lighting_patchcore.py:8:import numpy as np
+src\train_lighting_patchcore.py:9:import torch
+src\train_lighting_patchcore.py:10:from PIL import Image, ImageEnhance
+src\train_lighting_patchcore.py:11:from torch.utils.data import Dataset, DataLoader
+src\train_lighting_patchcore.py:12:from torchvision.transforms import v2
+src\train_lighting_patchcore.py:14:from anomalib.models import Patchcore
+src\train_padim.py:2:import argparse
+src\train_padim.py:3:import json
+src\train_padim.py:4:import time
+src\train_padim.py:5:from pathlib import Path
+src\train_padim.py:7:import torch
+src\train_padim.py:8:from PIL import Image
+src\train_padim.py:9:from torch.utils.data import Dataset, DataLoader
+src\train_padim.py:10:from torchvision.transforms import v2
+src\train_padim.py:11:from anomalib.models import Padim
+src\train_patchcore.py:2:from pathlib import Path
+src\train_patchcore.py:3:import json
+src\train_patchcore.py:4:import random
+src\train_patchcore.py:5:import time
+src\train_patchcore.py:6:import argparse
+src\train_patchcore.py:8:import torch
+src\train_patchcore.py:9:from PIL import Image
+src\train_patchcore.py:10:from torch.utils.data import DataLoader, Dataset
+src\train_patchcore.py:11:from torchvision.transforms import v2
+src\train_patchcore.py:13:from anomalib.models import Patchcore
+src\train_patchcore_bank8192.py:2:from pathlib import Path
+src\train_patchcore_bank8192.py:3:import json
+src\train_patchcore_bank8192.py:4:import random
+src\train_patchcore_bank8192.py:5:import time
+src\train_patchcore_bank8192.py:6:import argparse
+src\train_patchcore_bank8192.py:8:import torch
+src\train_patchcore_bank8192.py:9:from PIL import Image
+src\train_patchcore_bank8192.py:10:from torch.utils.data import DataLoader, Dataset
+src\train_patchcore_bank8192.py:11:from torchvision.transforms import v2
+src\train_patchcore_bank8192.py:13:from anomalib.models import Patchcore
+src\train_patchcore_resolution384.py:2:from pathlib import Path
+src\train_patchcore_resolution384.py:3:import json
+src\train_patchcore_resolution384.py:4:import random
+src\train_patchcore_resolution384.py:5:import time
+src\train_patchcore_resolution384.py:6:import argparse
+src\train_patchcore_resolution384.py:8:import torch
+src\train_patchcore_resolution384.py:9:from PIL import Image
+src\train_patchcore_resolution384.py:10:from torch.utils.data import DataLoader, Dataset
+src\train_patchcore_resolution384.py:11:from torchvision.transforms import v2
+src\train_patchcore_resolution384.py:13:from anomalib.models import Patchcore
+src\train_patchcore_resolution384_patch256.py:2:from pathlib import Path
+src\train_patchcore_resolution384_patch256.py:3:import json
+src\train_patchcore_resolution384_patch256.py:4:import random
+src\train_patchcore_resolution384_patch256.py:5:import time
+src\train_patchcore_resolution384_patch256.py:6:import argparse
+src\train_patchcore_resolution384_patch256.py:8:import torch
+src\train_patchcore_resolution384_patch256.py:9:from PIL import Image
+src\train_patchcore_resolution384_patch256.py:10:from torch.utils.data import DataLoader, 
+Dataset
+src\train_patchcore_resolution384_patch256.py:11:from torchvision.transforms import v2
+src\train_patchcore_resolution384_patch256.py:13:from anomalib.models import Patchcore
+src\train_regional_patchcore.py:2:import csv
+src\train_regional_patchcore.py:3:import hashlib
+src\train_regional_patchcore.py:4:import json
+src\train_regional_patchcore.py:5:import random
+src\train_regional_patchcore.py:6:import time
+src\train_regional_patchcore.py:8:import numpy as np
+src\train_regional_patchcore.py:9:import torch
+src\train_regional_patchcore.py:10:from PIL import Image
+src\train_regional_patchcore.py:11:from anomalib.models import Patchcore
+src\train_regional_patchcore.py:12:from controlled_common import ROOT, OUT, DEVICE, SPLITS
+_PATH, VISA_ROOT, preprocess
+src\train_regional_patchcore.py:13:from inspect_regional_patches import get_region, get_pa
+tch_grid
+src\train_tiled_patchcore.py:1:import csv
+src\train_tiled_patchcore.py:2:from pathlib import Path
+src\train_tiled_patchcore.py:3:import inspect_tiled_images
+src\train_tiled_patchcore.py:4:import gc
+src\train_tiled_patchcore.py:5:import hashlib
+src\train_tiled_patchcore.py:6:import json
+src\train_tiled_patchcore.py:7:import random
+src\train_tiled_patchcore.py:8:import time
+src\train_tiled_patchcore.py:10:import numpy as np
+src\train_tiled_patchcore.py:11:import torch
+src\train_tiled_patchcore.py:12:from PIL import Image
+src\train_tiled_patchcore.py:13:from anomalib.models import Patchcore
+src\train_tiled_patchcore.py:14:from controlled_common import OUT, VISA_ROOT, SPLITS_PATH,
+ DEVICE, preprocess
+src\train_tiled_patchcore.py:15:from inspect_tiled_images import extract_tiles, IMAGE_SIZE
+, OVERLAP
+src\validate_patchcore.py:2:from pathlib import Path
+src\validate_patchcore.py:3:import csv
+src\validate_patchcore.py:5:import torch
+src\validate_patchcore.py:6:from PIL import Image
+src\validate_patchcore.py:7:from torchvision.transforms import v2
+src\validate_patchcore.py:9:from anomalib.models import Patchcore
+src\verify_controlled_extra_models.py:1:from pathlib import Path
+src\verify_controlled_extra_models.py:2:import json
+src\verify_controlled_extra_models.py:3:import hashlib
+src\verify_controlled_extra_models.py:4:import torch
+src\verify_controlled_extra_models2.py:1:from pathlib import Path
+src\verify_controlled_extra_models2.py:2:import csv
+src\verify_controlled_extra_models2.py:3:import json
+src\verify_controlled_extra_models2.py:4:import hashlib
+src\verify_controlled_extra_models2.py:5:import torch
+src\verify_controlled_seeds.py:1:from pathlib import Path
+src\verify_controlled_seeds.py:2:import json
+src\verify_controlled_seeds.py:3:import hashlib
+src\verify_controlled_seeds.py:4:import torch
+src\verify_controlled_synthetic.py:1:from pathlib import Path
+src\verify_controlled_synthetic.py:2:import csv
+src\verify_controlled_synthetic.py:3:import json
+src\verify_controlled_synthetic.py:4:from collections import Counter
+src\verify_controlled_synthetic.py:5:import numpy as np
+src\verify_controlled_synthetic.py:6:from PIL import Image
+src\verify_controlled_synthetic.py:7:from torchvision.transforms import v2, InterpolationM
+ode
+src\verify_padim_integrity.py:1:from pathlib import Path
+src\verify_padim_integrity.py:2:import csv
+src\verify_padim_integrity.py:3:import hashlib
+src\verify_padim_integrity.py:4:import json
+src\verify_padim_integrity.py:5:import gc
+src\verify_padim_integrity.py:6:import torch
+src\verify_padim_integrity.py:7:from evaluate_padim_test import load_padim
+src\verify_padim_integrity.py:8:from evaluate_multicategory_test import predict
+src\verify_splits.py:2:from pathlib import Path
+src\verify_splits.py:3:from collections import Counter
+src\verify_splits.py:4:import csv
+src\verify_splits.py:5:import json
+src\visualize_dataset.py:2:from pathlib import Path
+src\visualize_dataset.py:3:import csv
+src\visualize_dataset.py:4:import matplotlib.pyplot as plt
+src\visualize_dataset.py:5:from PIL import Image
+src\visualize_failure_case.py:2:from pathlib import Path
+src\visualize_failure_case.py:4:import matplotlib.pyplot as plt
+src\visualize_failure_case.py:5:import numpy as np
+src\visualize_failure_case.py:6:import torch
+src\visualize_failure_case.py:7:from PIL import Image, ImageEnhance
+src\visualize_failure_case.py:8:from torchvision.transforms import v2
+src\visualize_failure_case.py:10:from anomalib.models import Patchcore
+src\visualize_hard_synthetic_anomalies.py:2:from pathlib import Path
+src\visualize_hard_synthetic_anomalies.py:3:import random
+src\visualize_hard_synthetic_anomalies.py:5:import matplotlib.pyplot as plt
+src\visualize_hard_synthetic_anomalies.py:6:import numpy as np
+src\visualize_hard_synthetic_anomalies.py:7:from PIL import Image
+src\visualize_lighting.py:2:from pathlib import Path
+src\visualize_lighting.py:3:import csv
+src\visualize_lighting.py:5:import matplotlib.pyplot as plt
+src\visualize_lighting.py:6:import numpy as np
+src\visualize_lighting.py:7:from PIL import Image, ImageEnhance
+src\visualize_real_failure_cases.py:2:from pathlib import Path
+src\visualize_real_failure_cases.py:3:import csv
+src\visualize_real_failure_cases.py:4:import json
+src\visualize_real_failure_cases.py:6:import numpy as np
+src\visualize_real_failure_cases.py:7:import pandas as pd
+src\visualize_real_failure_cases.py:8:import torch
+src\visualize_real_failure_cases.py:9:import matplotlib.pyplot as plt
+src\visualize_real_failure_cases.py:11:from PIL import Image
+src\visualize_real_failure_cases.py:12:from torchvision.transforms import v2
+src\visualize_real_failure_cases.py:13:from anomalib.models import Patchcore
+src\visualize_synthetic_anomalies.py:2:from pathlib import Path
+src\visualize_synthetic_anomalies.py:3:import csv
+src\visualize_synthetic_anomalies.py:5:import matplotlib.pyplot as plt
+src\visualize_synthetic_anomalies.py:6:from PIL import Image
+
+

@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "case_count": 24,
+  "prediction_count": 72,
+  "error_count": 56,
+  "prediction_recheck_passed": true,
+  "official_test_manifest_match": true,
+  "fixed_calibrated_thresholds": true,
+  "manual_analysis_completed": true,
+  "selection": "Four FN and four FP per category, ranked by number of failing models then filename; descriptive, not representative.",
+  "manual_analysis_case_count": 24,
+  "manual_analysis_note": "Visual observations and measured statistics; causes and solutions are hypotheses."
+}

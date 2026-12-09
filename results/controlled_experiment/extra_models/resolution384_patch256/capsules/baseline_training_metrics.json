@@ -1,0 +1,19 @@
+{
+  "category": "capsules",
+  "model": "baseline",
+  "seed": 42,
+  "image_size": 384,
+  "interpolation": "bilinear",
+  "batch_size": 1,
+  "training_images": 433,
+  "candidate_patches": 110848,
+  "memory_bank_size": 2048,
+  "embedding_dimension": 1536,
+  "original_patches_per_image": 256,
+  "augmented_patches_per_image": 0,
+  "patch_indices_sha256": "16f56d119becb2c088aa81a0e552f5c118860d6b4dfab8564f5c37cae94f4a70",
+  "training_manifest_sha256": "15f280b3101878258385af3442fd90fa4e5e5363e84a468823f60769a7fe3b1f",
+  "training_time_seconds": 15.23,
+  "peak_gpu_memory_mb": 1665.54,
+  "device": "cuda"
+}

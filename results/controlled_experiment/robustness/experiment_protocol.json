@@ -1,0 +1,49 @@
+{
+  "conditions": [
+    "original",
+    "brightness_07",
+    "brightness_13",
+    "contrast_08",
+    "contrast_12",
+    "local_shadow",
+    "brightness_05",
+    "brightness_15",
+    "contrast_06",
+    "contrast_14",
+    "strong_shifted_shadow",
+    "combined_dark_contrast",
+    "combined_bright_shadow"
+  ],
+  "known": [
+    "original",
+    "brightness_07",
+    "brightness_13",
+    "contrast_08",
+    "contrast_12",
+    "local_shadow"
+  ],
+  "resize": "bilinear_256_before_lighting",
+  "fixed_threshold": true,
+  "shadow": [
+    0.4,
+    0.75,
+    0.5,
+    0.25,
+    0.4
+  ],
+  "shifted_shadow": [
+    0.6,
+    0.3,
+    0.65,
+    0.25,
+    0.4
+  ],
+  "combined_dark_contrast": [
+    0.7,
+    0.8
+  ],
+  "combined_bright_shadow": [
+    1.3,
+    0.6
+  ]
+}

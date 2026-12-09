@@ -1,0 +1,17 @@
+model_id,category,model,seed,kind,severity,normal_count,anomaly_count,image_auroc,pixel_auroc,recall,fpr,mean_score_delta,paired_increase,normal_to_anomaly_count
+capsules/efficientad10000/seed42,capsules,efficientad10000,42,all,all,4,36,0.5,0.5657374427481224,0.0,0.0,7.3319921890894575e-06,0.5,0
+capsules/efficientad10000/seed42,capsules,efficientad10000,42,all,mild,4,12,0.5,0.5596139232916054,0.0,0.0,6.635052462418874e-06,0.5,0
+capsules/efficientad10000/seed42,capsules,efficientad10000,42,all,medium,4,12,0.5,0.5574050730005872,0.0,0.0,8.586794137954712e-06,0.5,0
+capsules/efficientad10000/seed42,capsules,efficientad10000,42,all,strong,4,12,0.5,0.5801999843647656,0.0,0.0,6.774129966894786e-06,0.5,0
+capsules/efficientad10000/seed42,capsules,efficientad10000,42,scratch,all,4,12,0.4375,0.4912790044563138,0.0,0.0,-1.6292246679464977e-05,0.25,0
+capsules/efficientad10000/seed42,capsules,efficientad10000,42,scratch,mild,4,4,0.4375,0.4861679803901585,0.0,0.0,2.4493783712387085e-07,0.25,0
+capsules/efficientad10000/seed42,capsules,efficientad10000,42,scratch,medium,4,4,0.4375,0.489243054378506,0.0,0.0,-1.4479272067546844e-05,0.25,0
+capsules/efficientad10000/seed42,capsules,efficientad10000,42,scratch,strong,4,4,0.4375,0.49846241758912524,0.0,0.0,-3.4642405807971954e-05,0.25,0
+capsules/efficientad10000/seed42,capsules,efficientad10000,42,spot,all,4,12,0.5416666666666666,0.44521808475438746,0.0,0.0,6.9302817185719805e-06,0.6666666666666666,0
+capsules/efficientad10000/seed42,capsules,efficientad10000,42,spot,mild,4,4,0.5,0.4503036356895309,0.0,0.0,5.550682544708252e-06,0.5,0
+capsules/efficientad10000/seed42,capsules,efficientad10000,42,spot,medium,4,4,0.5625,0.4401532353156336,0.0,0.0,4.9192458391189575e-06,0.75,0
+capsules/efficientad10000/seed42,capsules,efficientad10000,42,spot,strong,4,4,0.5625,0.4451458134498786,0.0,0.0,1.0320916771888733e-05,0.75,0
+capsules/efficientad10000/seed42,capsules,efficientad10000,42,color_shift,all,4,12,0.5208333333333333,0.6988984090919554,0.0,0.0,3.135794152816137e-05,0.5833333333333334,0
+capsules/efficientad10000/seed42,capsules,efficientad10000,42,color_shift,mild,4,4,0.5625,0.6824862501834152,0.0,0.0,1.41095370054245e-05,0.75,0
+capsules/efficientad10000/seed42,capsules,efficientad10000,42,color_shift,medium,4,4,0.5,0.685369690839707,0.0,0.0,3.532040864229202e-05,0.5,0
+capsules/efficientad10000/seed42,capsules,efficientad10000,42,color_shift,strong,4,4,0.5,0.7287677508396456,0.0,0.0,4.464387893676758e-05,0.5,0

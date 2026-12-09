@@ -1,0 +1,2 @@
+model_id,local_mean_delta,local_max_delta,outside_mean_delta,global_score_delta,inside_minus_outside_max,peak_inside,original_peak_inside,normal_to_anomaly
+pcb1/regional/seed42,0.18695703228392327,0.287777582804362,0.0023317120697659752,0.00039312574598524306,-9.863089137607151,0.0,0.0,0.0
