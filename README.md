@@ -272,3 +272,43 @@ Veri kümesi ve model ağırlıkları haricî kaynaklardan sağlanmaktadır.
 - PyTorch: https://pytorch.org/
 - Streamlit: https://streamlit.io/
 
+## Bağımsız Çıkarım (CLI Inference)
+
+Streamlit arayüzüne ek olarak modeller terminal üzerinden tek bir görüntü üzerinde çalıştırılabilir.
+
+Projenin ana dizininde aşağıdaki komutu çalıştırın:
+
+```powershell
+python src/inference.py --image "datasets/VisA/candle/Data/Images/Anomaly/001.JPG" --category candle --model lighting --seed 42 --output demo/inference_result.png
+```
+
+Desteklenen parametreler:
+
+| Parametre | Açıklama |
+|---|---|
+| `--image` | Analiz edilecek görüntünün dosya yolu |
+| `--category` | candle, capsules, pcb1 |
+| `--model` | baseline, lighting, padim |
+| `--seed` | 42, 123, 2026 (PaDiM için yalnızca 42) |
+| `--output` | Sonuç görselinin kaydedileceği dosya yolu |
+
+Çıkarım sırasında model ağırlıklarının SHA-256 bütünlüğü doğrulanır ve önceden kalibre edilmiş karar eşiği kullanılır. Anomali skoru, sınıflandırma sonucu, ısı haritası ve orijinal görüntü üzerine bindirilmiş anomali haritası üretilir.
+
+Anomali skoru bir olasılık değeri değildir. Isı haritaları kesin kusur maskesi olarak değerlendirilmemelidir.
+
+## Temiz Ortam ve Tekrarlanabilirlik Doğrulaması
+
+09.12.2026 tarihinde mevcut geliştirme ortamından ayrı bir Python sanal ortamı oluşturularak `environment/requirements.txt` dosyasındaki bağımlılıklar yüklenmiştir.
+
+- Python 3.12.7
+- PyTorch 2.14.1+cu126
+- Anomalib 2.7.0
+- Streamlit 1.67.0
+- CUDA desteği: Aktif
+- Bağımlılık kontrolü: Başarılı
+- Checkpoint SHA-256 doğrulaması: Başarılı
+- Bağımsız çıkarım testi: Başarılı
+
+Lighting PatchCore modeli, Candle kategorisindeki `001.JPG` görüntüsünde her iki ortamda da 59.271061 anomali skoru ve 58.258431 karar eşiği ile aynı sınıflandırma sonucunu üretmiştir.
+
+Bu doğrulama aynı fiziksel bilgisayarda, ayrı Python ortamları kullanılarak gerçekleştirilmiştir. Farklı donanımlarda birebir sayısal eşitlik garanti edilmemektedir. İlk çalıştırmada ön eğitimli özellik çıkarıcı ağırlıklarının indirilmesi için internet bağlantısı gerekebilir.
