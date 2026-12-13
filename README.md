@@ -192,7 +192,7 @@ Model ağırlıkları boyutları nedeniyle GitHub deposuna eklenmemiştir.
 
 [Google Drive – Model Ağırlıkları ve Proje Dosyaları](https://drive.google.com/drive/folders/11qLWCTluhC1WllZ6wM3ZEOjuJGcsPnOH?usp=drive_link)
 
-`IndustrialAnomalyDetection_weights.zip` dosyasını indirin ve proje ana dizinine çıkartın. **Not:** Mevcut Drive paketinin dokuz nihai modelin tüm bağımlılıklarını içerdiği henüz doğrulanmamıştır.
+`IndustrialAnomalyDetection_weights.zip` dosyasını indirin ve proje ana dizinine çıkartın.
 
 Arşiv içerisindeki `results/` ve `weights/` klasörlerinin mevcut proje klasörleriyle birleşmesini sağlayın. Dosya yollarını değiştirmeyin.
 
