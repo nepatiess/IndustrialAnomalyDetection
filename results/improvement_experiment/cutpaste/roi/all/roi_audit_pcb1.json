@@ -1,0 +1,13 @@
+{
+  "mode": "all",
+  "categories": [
+    "pcb1"
+  ],
+  "image_size": 256,
+  "processed_images": 723,
+  "passed_images": 723,
+  "failed_images": 0,
+  "training_only": true,
+  "official_test_used": false,
+  "model_training_performed": false
+}

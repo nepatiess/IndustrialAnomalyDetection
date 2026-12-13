@@ -1,4 +1,3 @@
-
 # Python
 .venv/
 venv/
@@ -37,9 +36,26 @@ Thumbs.db
 results/visualizations/*
 !results/visualizations/final/
 # Model weights and archives
-*.pt
 *.zip
 *.tmp
 
 # Local inventory
 experiments/results_inventory.csv
+# Improvement experiment generated assets
+results/improvement_experiment/**/*.png
+results/improvement_experiment/**/*.jpg
+results/improvement_experiment/**/*.jpeg
+results/improvement_experiment/**/*.npz
+results/improvement_experiment/**/*.npy
+results/improvement_experiment/**/*.pt
+results/improvement_experiment/**/*.pth
+results/improvement_experiment/**/*.ckpt
+results/improvement_experiment/**/*.zip
+
+
+# Local temporary files
+python_imports.txt
+proje_yapisi.txt
+app (*).py
+app_legacy.py
+app_improved.py

@@ -1,0 +1,14 @@
+{
+  "seed": 42,
+  "image_size": 256,
+  "normal_images": 24,
+  "requested_synthetic_images": 48,
+  "successful_synthetic_images": 48,
+  "failed_synthetic_images": 0,
+  "outside_roi_changes": 0,
+  "outside_mask_changes": 0,
+  "training_only": true,
+  "official_test_used": false,
+  "model_training_performed": false,
+  "status": "PASS"
+}

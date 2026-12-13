@@ -1,0 +1,15 @@
+{
+  "mode": "preview",
+  "categories": [
+    "candle",
+    "capsules",
+    "pcb1"
+  ],
+  "image_size": 256,
+  "processed_images": 24,
+  "passed_images": 24,
+  "failed_images": 0,
+  "training_only": true,
+  "official_test_used": false,
+  "model_training_performed": false
+}

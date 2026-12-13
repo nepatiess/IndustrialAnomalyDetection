@@ -1,0 +1,14 @@
+{
+  "models": 7,
+  "inferences": 793,
+  "prediction_records": 17446,
+  "summary_records": 154,
+  "control_comparisons": 88,
+  "v1_v2_comparisons": 22,
+  "previous_comparisons": 154,
+  "eligible_methods": 114,
+  "official_test_used": false,
+  "validation_type": "reused_synthetic_pilot",
+  "independent_validation": false,
+  "status": "PASS"
+}

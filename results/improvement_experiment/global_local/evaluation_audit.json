@@ -1,0 +1,38 @@
+{
+  "categories": [
+    "candle",
+    "capsules",
+    "pcb1"
+  ],
+  "local_methods": 22,
+  "alpha_values": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "normalization": "z_score",
+  "normalization_source": "calibration",
+  "calibration_quantile": 0.95,
+  "quantile_method": "higher",
+  "threshold_comparison": ">",
+  "maximum_normal_check_fpr": 0.1,
+  "maximum_pilot_fpr": 0.0,
+  "summaries": 726,
+  "unique_configurations": 663,
+  "predictions": 84700,
+  "eligible_methods": 223,
+  "local_reference_verification": "PASS",
+  "global_score_consistency": "PASS",
+  "official_test_used": false,
+  "new_training": false,
+  "new_inference": false,
+  "exploratory": true
+}

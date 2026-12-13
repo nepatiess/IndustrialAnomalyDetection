@@ -1,0 +1,32 @@
+{
+  "category": "capsules",
+  "model": "baseline_pooled_L3",
+  "configuration": "L3",
+  "backbone": "wide_resnet50_2",
+  "layers": [
+    "layer3"
+  ],
+  "seed": 42,
+  "image_size": 256,
+  "interpolation": "bilinear",
+  "batch_size": 1,
+  "num_neighbors": 9,
+  "training_images": 433,
+  "candidate_patches": 27712,
+  "memory_bank_size": 2048,
+  "embedding_dimension": 1024,
+  "patch_grid": 16,
+  "patches_per_image": 64,
+  "original_patches_per_image": 64,
+  "augmented_patches_per_image": 0,
+  "feature_pooling": true,
+  "feature_pooler": "AvgPool2d(kernel_size=3, stride=1, padding=1)",
+  "patch_indices_sha256": "5f7424446a02cf424d760118d00d87e256072bb2e92fcb90ca505ab86c556986",
+  "training_manifest_sha256": "15f280b3101878258385af3442fd90fa4e5e5363e84a468823f60769a7fe3b1f",
+  "reference_checkpoint_sha256": "9927783ead81ee4b80be6d89319ae2c2ea4ace51304350577fe5dcd9042da3c5",
+  "training_time_seconds": 13.9222,
+  "peak_gpu_memory_mib": 407.64599609375,
+  "checkpoint_sha256": "5d0a9a1e6f71b81a0b9690a61cbb391adba20225665c98bf905ee7f3da4972a8",
+  "checkpoint_size_mib": 8.002507209777832,
+  "inference_smoke_test": "PASS"
+}

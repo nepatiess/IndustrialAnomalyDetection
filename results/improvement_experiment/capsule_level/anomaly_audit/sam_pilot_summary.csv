@@ -1,0 +1,13 @@
+filename,source_image,raw_masks,filtered_candidates,v2_filter_count,shadow_rejected
+064.JPG,capsules/Data/Images/Anomaly/064.JPG,64,19,19,0
+062.JPG,capsules/Data/Images/Anomaly/062.JPG,58,20,20,0
+040.JPG,capsules/Data/Images/Anomaly/040.JPG,71,20,20,0
+096.JPG,capsules/Data/Images/Anomaly/096.JPG,64,20,20,0
+018.JPG,capsules/Data/Images/Anomaly/018.JPG,67,20,20,0
+098.JPG,capsules/Data/Images/Anomaly/098.JPG,60,20,21,1
+085.JPG,capsules/Data/Images/Anomaly/085.JPG,70,20,20,0
+065.JPG,capsules/Data/Images/Anomaly/065.JPG,67,20,20,0
+042.JPG,capsules/Data/Images/Anomaly/042.JPG,69,20,20,0
+010.JPG,capsules/Data/Images/Anomaly/010.JPG,62,20,20,0
+000.JPG,capsules/Data/Images/Anomaly/000.JPG,65,20,20,0
+031.JPG,capsules/Data/Images/Anomaly/031.JPG,58,20,20,0

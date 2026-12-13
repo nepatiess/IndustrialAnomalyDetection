@@ -1,0 +1,13 @@
+{
+  "category": "candle",
+  "epochs_completed": 5,
+  "training_images": 720,
+  "samples_per_epoch": 2160,
+  "training_only": true,
+  "official_test_used": false,
+  "amp": true,
+  "cpu_threads": 2,
+  "sleep_ms": 100,
+  "checkpoint_sha256": "0a97b0c85090e3ed424faee4a727190b298e43e898b3d3ebf2b9ad7a31a99714",
+  "status": "PASS"
+}

@@ -1,0 +1,140 @@
+[
+  {
+    "model_id": "candle/baseline/seed42",
+    "filename": "candle/Data/Images/Normal/0003.JPG",
+    "num_neighbors": 9,
+    "raw_shape": [
+      32,
+      32
+    ],
+    "map_shape": [
+      256,
+      256
+    ],
+    "original_score": 55.24884033203125,
+    "raw_min": 32.17707824707031,
+    "raw_max": 55.24936294555664,
+    "raw_mean": 43.64008331298828,
+    "raw_top005": 53.258148193359375,
+    "raw_top01": 52.78878402709961,
+    "raw_top05": 50.86674118041992,
+    "raw_top10": 49.649166107177734,
+    "smoothed_max": 54.606910705566406,
+    "smoothed_mean": 43.63848114013672
+  },
+  {
+    "model_id": "candle/lighting/seed42",
+    "filename": "candle/Data/Images/Normal/0003.JPG",
+    "num_neighbors": 9,
+    "raw_shape": [
+      32,
+      32
+    ],
+    "map_shape": [
+      256,
+      256
+    ],
+    "original_score": 56.738765716552734,
+    "raw_min": 33.19713592529297,
+    "raw_max": 56.74489974975586,
+    "raw_mean": 44.394264221191406,
+    "raw_top005": 54.431156158447266,
+    "raw_top01": 53.35647964477539,
+    "raw_top05": 51.032958984375,
+    "raw_top10": 50.05949401855469,
+    "smoothed_max": 55.98759078979492,
+    "smoothed_mean": 44.392486572265625
+  },
+  {
+    "model_id": "capsules/baseline/seed42",
+    "filename": "capsules/Data/Images/Normal/001.JPG",
+    "num_neighbors": 9,
+    "raw_shape": [
+      32,
+      32
+    ],
+    "map_shape": [
+      256,
+      256
+    ],
+    "original_score": 76.12166595458984,
+    "raw_min": 45.1559944152832,
+    "raw_max": 76.12177276611328,
+    "raw_mean": 63.596832275390625,
+    "raw_top005": 75.12598419189453,
+    "raw_top01": 74.55532836914062,
+    "raw_top05": 73.00733947753906,
+    "raw_top10": 72.16985321044922,
+    "smoothed_max": 73.92288970947266,
+    "smoothed_mean": 63.5970344543457
+  },
+  {
+    "model_id": "capsules/lighting/seed42",
+    "filename": "capsules/Data/Images/Normal/001.JPG",
+    "num_neighbors": 9,
+    "raw_shape": [
+      32,
+      32
+    ],
+    "map_shape": [
+      256,
+      256
+    ],
+    "original_score": 74.4154281616211,
+    "raw_min": 45.1559944152832,
+    "raw_max": 74.4154281616211,
+    "raw_mean": 63.39835739135742,
+    "raw_top005": 74.05642700195312,
+    "raw_top01": 73.79094696044922,
+    "raw_top05": 72.4398193359375,
+    "raw_top10": 71.72664642333984,
+    "smoothed_max": 73.07615661621094,
+    "smoothed_mean": 63.398406982421875
+  },
+  {
+    "model_id": "pcb1/baseline/seed42",
+    "filename": "pcb1/Data/Images/Normal/0006.JPG",
+    "num_neighbors": 9,
+    "raw_shape": [
+      32,
+      32
+    ],
+    "map_shape": [
+      256,
+      256
+    ],
+    "original_score": 73.98426818847656,
+    "raw_min": 41.837337493896484,
+    "raw_max": 73.98455047607422,
+    "raw_mean": 54.02273178100586,
+    "raw_top005": 71.98759460449219,
+    "raw_top01": 70.69271850585938,
+    "raw_top05": 66.94764709472656,
+    "raw_top10": 65.074951171875,
+    "smoothed_max": 71.0780258178711,
+    "smoothed_mean": 54.021728515625
+  },
+  {
+    "model_id": "pcb1/lighting/seed42",
+    "filename": "pcb1/Data/Images/Normal/0006.JPG",
+    "num_neighbors": 9,
+    "raw_shape": [
+      32,
+      32
+    ],
+    "map_shape": [
+      256,
+      256
+    ],
+    "original_score": 76.47862243652344,
+    "raw_min": 41.12394332885742,
+    "raw_max": 76.47863006591797,
+    "raw_mean": 54.62035369873047,
+    "raw_top005": 72.84261322021484,
+    "raw_top01": 71.59197235107422,
+    "raw_top05": 67.59178924560547,
+    "raw_top10": 65.75778198242188,
+    "smoothed_max": 72.00804901123047,
+    "smoothed_mean": 54.619117736816406
+  }
+]

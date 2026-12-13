@@ -1,0 +1,39 @@
+{
+  "category": "candle",
+  "model": "dinov2_patchcore",
+  "backbone": "vit_small_patch14_dinov2.lvd142m",
+  "seed": 42,
+  "image_size": 252,
+  "patch_size": 14,
+  "patch_grid": 18,
+  "embedding_dimension": 384,
+  "training_images": 720,
+  "candidate_patches": 46080,
+  "memory_bank_size": 2048,
+  "global_memory_bank_size": 720,
+  "patches_per_image": 64,
+  "feature_pooling": false,
+  "feature_normalization": "none",
+  "distance_metric": "euclidean",
+  "interpolation": "bicubic",
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "training_manifest_sha256": "5050b494903ca706f377e19098d1aa0b8681236631abae965a9bb0d7dc4051c9",
+  "patch_indices_sha256": "a31b76b75002478a488f4f7bc1998abc9e61126865e75fc7fd0f7366bf9c2106",
+  "training_time_seconds": 20.852,
+  "peak_gpu_memory_mib": 278.65380859375,
+  "batch_size": 1,
+  "torch_version": "2.14.1+cu126",
+  "timm_version": "1.0.30",
+  "inference_smoke_test": "PASS",
+  "checkpoint_sha256": "6975ae5817fad33c40a798e08d9937c7b46d8e10f78523b3a67d3ae10769ccd3",
+  "checkpoint_size_mib": 4.057492256164551
+}

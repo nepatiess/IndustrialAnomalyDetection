@@ -1,0 +1,13 @@
+{
+  "category": "capsules",
+  "epochs_completed": 5,
+  "training_images": 433,
+  "samples_per_epoch": 1299,
+  "training_only": true,
+  "official_test_used": false,
+  "amp": true,
+  "cpu_threads": 2,
+  "sleep_ms": 100,
+  "checkpoint_sha256": "0862fb26cdb699a9a4557a617f954f70c2dd7ac6d3f66273e2ae30f13cfad0e7",
+  "status": "PASS"
+}

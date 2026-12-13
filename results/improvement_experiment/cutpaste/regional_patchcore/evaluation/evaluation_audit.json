@@ -1,0 +1,13 @@
+{
+  "models": 2,
+  "image_inferences": 186,
+  "tile_inferences": 9114,
+  "prediction_records": 4092,
+  "summary_records": 44,
+  "eligible_methods": 0,
+  "official_test_used": false,
+  "independent_validation": false,
+  "merge": "pixelwise_max",
+  "original_score": "max_tile_weighted_score",
+  "status": "PASS"
+}

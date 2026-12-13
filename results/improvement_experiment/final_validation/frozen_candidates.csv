@@ -1,0 +1,10 @@
+category,family,configuration,method,threshold,pilot_eligible,model_id
+candle,baseline,baseline,blur_0_top_1pct,54.03707504272461,True,candle/baseline/seed42
+candle,dino,DINOv2,blur_2_max,26.77501106262207,True,candle/dinov2_patchcore/seed42
+candle,layer,L23,blur_2_top_1pct,28.635921478271484,True,candle/baseline_pooled_L23/seed42
+capsules,baseline,baseline,blur_1_top_1pct,74.99774932861328,True,capsules/baseline/seed42
+capsules,cut,cutpaste_v1,blur_8_top_5pct,2.1140472888946533,True,capsules/resnet18_cutpaste_v1/seed42
+capsules,regional,imagenet_control,raw_mean,1.9403414726257324,False,capsules/regional_imagenet_control/seed42
+pcb1,baseline,baseline,blur_4_max,76.47975158691406,True,pcb1/baseline/seed42
+pcb1,layer,L2,raw_mean,20.886362075805664,True,pcb1/baseline_pooled_L2/seed42
+pcb1,dino,DINOv2,blur_4_max,26.809738159179688,True,pcb1/dinov2_patchcore/seed42

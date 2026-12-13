@@ -54,7 +54,7 @@ Veri kümesi: https://github.com/amazon-science/spot-diff
 
 ## Deneysel Çalışmalar
 
-- 34 model konfigürasyonu
+- İlk deney aşamasında 34 model konfigürasyonu (sonraki iyileştirmeler hariç)
 - 24 kontrollü deney konfigürasyonu
 - 10 keşifsel deney konfigürasyonu
 - 560 benzersiz gerçek test görüntüsü
@@ -96,18 +96,36 @@ Nihai sonuç dosyaları:
 - `results/controlled_experiment/final/final_test_summary.csv`
 - `results/controlled_experiment/final/final_benchmark_summary.csv`
 
+## Nihai Model Karşılaştırması
+
+Seed 42 ile sabitlenen dokuz yapılandırmanın resmî test ayrımındaki **keşifsel** sonuçları aşağıdadır. Bu sonuçlar bağımsız bir doğrulama kümesindeki başarı olarak yorumlanmamalıdır.
+
+| Kategori | Model | AUROC | Recall | Precision | F1 | Piksel AUROC |
+|---|---|---:|---:|---:|---:|---:|
+| candle | PatchCore | %86,04 | %67,00 | %87,01 | %75,71 | %95,64 |
+| candle | DINOv2 (önerilen) | %94,86 | %83,00 | %93,26 | %87,83 | %97,59 |
+| candle | Pooled WRN50 L2+L3 | %95,92 | %92,00 | %88,46 | %90,20 | %99,07 |
+| capsules | PatchCore | %74,95 | %38,00 | %90,48 | %53,52 | %93,87 |
+| capsules | CutPaste V1 (önerilen) | %76,48 | %51,00 | %92,73 | %65,81 | %96,50 |
+| capsules | Regional ImageNet | %84,28 | %48,00 | %92,31 | %63,16 | %96,23 |
+| pcb1 | PatchCore | %85,92 | %24,00 | %96,00 | %38,40 | %97,93 |
+| pcb1 | Pooled WRN50 L2 (önerilen) | %93,69 | %76,00 | %90,48 | %82,61 | %98,96 |
+| pcb1 | DINOv2 | %90,45 | %71,00 | %86,59 | %78,02 | %98,65 |
+
+Önerilen modeller uygulamadaki varsayılan tercihlerdir; her metrikte en yüksek sonucu veren model olmak zorunda değildir. Regional ImageNet pilot uygunluk koşulunu karşılamamıştır. Kapsül bazlı SAM/PatchCore ve skor birleştirme deneyleri araştırılmış ancak nihai canlı model seçimine alınmamıştır.
+
+Sonuçlar: `results/improvement_experiment/final_validation/final_summary.csv` ve `frozen_candidates.csv` (aynı dizin).
+
 ## Uygulama
 
-Streamlit tabanlı kullanıcı arayüzü altı bölümden oluşmaktadır:
+Streamlit arayüzü dört bölümden oluşur:
 
-1. Anomali Tespiti
-2. Model Karşılaştırması
-3. Deneysel Sonuçlar
-4. Performans Analizi
-5. Hata Analizi
-6. Proje Bilgileri
+1. **Anomali Tespiti:** Görüntü yükleme, kategori ve model seçimi, sabit eşik ile karar, skor ve ısı haritası.
+2. **Model Karşılaştırması:** Aynı görüntü üzerinde kategoriye ait üç modelin karşılaştırılması.
+3. **Deneysel Analiz:** Saklanan araştırma ve iyileştirme sonuçları.
+4. **Proje Bilgileri:** Veri kümesi ve yöntem bilgileri.
 
-Uygulama görüntü yükleme, model seçimi, anomali skoru hesaplama, kusur ısı haritası oluşturma ve deney sonuçlarını karşılaştırma özelliklerini sunmaktadır.
+Canlı tahmin için CUDA gereklidir. Dokuz modelin yerel ortamda canlı çıkarımı denenmiştir.
 
 ## Kullanılan Teknolojiler
 
@@ -174,7 +192,7 @@ Model ağırlıkları boyutları nedeniyle GitHub deposuna eklenmemiştir.
 
 [Google Drive – Model Ağırlıkları ve Proje Dosyaları](https://drive.google.com/drive/folders/11qLWCTluhC1WllZ6wM3ZEOjuJGcsPnOH?usp=drive_link)
 
-`IndustrialAnomalyDetection_weights.zip` dosyasını indirin ve proje ana dizinine çıkartın.
+`IndustrialAnomalyDetection_weights.zip` dosyasını indirin ve proje ana dizinine çıkartın. **Not:** Mevcut Drive paketinin dokuz nihai modelin tüm bağımlılıklarını içerdiği henüz doğrulanmamıştır.
 
 Arşiv içerisindeki `results/` ve `weights/` klasörlerinin mevcut proje klasörleriyle birleşmesini sağlayın. Dosya yollarını değiştirmeyin.
 
@@ -212,17 +230,13 @@ Gerçek test değerlendirmesi:
 python src/evaluate_controlled_test.py
 ```
 
-Performans ölçümleri:
+Nihai model değerlendirmesi (gerekli deney girdileri ve ağırlıklar mevcutsa):
 
 ```powershell
-python src/benchmark_controlled_models.py
+python src/improvement/run_final_validation.py
 ```
 
-Nihai grafiklerin oluşturulması:
-
-```powershell
-python src/generate_finall_figures.py
-```
+Tamamlanan bazı analiz ve grafik üretim betikleri ile ara deney çıktıları yerel arşive taşınmıştır; eski deneylerin yeniden çalıştırılması bunların geri yüklenmesini gerektirebilir.
 
 Eğitim ve değerlendirme işlemleri ilgili veri kümesinin ve gerekli model dosyalarının hazırlanmasını gerektirir. Hazır ağırlıklarla uygulamayı kullanmak için yeniden eğitim yapılması zorunlu değildir.
 
@@ -241,6 +255,7 @@ IndustrialAnomalyDetection/
 ├── results/
 │   ├── audit/
 │   ├── controlled_experiment/
+│   ├── improvement_experiment/
 │   └── models/
 ├── weights/
 ├── report/
@@ -272,43 +287,11 @@ Veri kümesi ve model ağırlıkları haricî kaynaklardan sağlanmaktadır.
 - PyTorch: https://pytorch.org/
 - Streamlit: https://streamlit.io/
 
-## Bağımsız Çıkarım (CLI Inference)
+## Akademik Bilgiler
 
-Streamlit arayüzüne ek olarak modeller terminal üzerinden tek bir görüntü üzerinde çalıştırılabilir.
-
-Projenin ana dizininde aşağıdaki komutu çalıştırın:
-
-```powershell
-python src/inference.py --image "datasets/VisA/candle/Data/Images/Anomaly/001.JPG" --category candle --model lighting --seed 42 --output demo/inference_result.png
-```
-
-Desteklenen parametreler:
-
-| Parametre | Açıklama |
-|---|---|
-| `--image` | Analiz edilecek görüntünün dosya yolu |
-| `--category` | candle, capsules, pcb1 |
-| `--model` | baseline, lighting, padim |
-| `--seed` | 42, 123, 2026 (PaDiM için yalnızca 42) |
-| `--output` | Sonuç görselinin kaydedileceği dosya yolu |
-
-Çıkarım sırasında model ağırlıklarının SHA-256 bütünlüğü doğrulanır ve önceden kalibre edilmiş karar eşiği kullanılır. Anomali skoru, sınıflandırma sonucu, ısı haritası ve orijinal görüntü üzerine bindirilmiş anomali haritası üretilir.
-
-Anomali skoru bir olasılık değeri değildir. Isı haritaları kesin kusur maskesi olarak değerlendirilmemelidir.
-
-## Temiz Ortam ve Tekrarlanabilirlik Doğrulaması
-
-09.12.2026 tarihinde mevcut geliştirme ortamından ayrı bir Python sanal ortamı oluşturularak `environment/requirements.txt` dosyasındaki bağımlılıklar yüklenmiştir.
-
-- Python 3.12.7
-- PyTorch 2.14.1+cu126
-- Anomalib 2.7.0
-- Streamlit 1.67.0
-- CUDA desteği: Aktif
-- Bağımlılık kontrolü: Başarılı
-- Checkpoint SHA-256 doğrulaması: Başarılı
-- Bağımsız çıkarım testi: Başarılı
-
-Lighting PatchCore modeli, Candle kategorisindeki `001.JPG` görüntüsünde her iki ortamda da 59.271061 anomali skoru ve 58.258431 karar eşiği ile aynı sınıflandırma sonucunu üretmiştir.
-
-Bu doğrulama aynı fiziksel bilgisayarda, ayrı Python ortamları kullanılarak gerçekleştirilmiştir. Farklı donanımlarda birebir sayısal eşitlik garanti edilmemektedir. İlk çalıştırmada ön eğitimli özellik çıkarıcı ağırlıklarının indirilmesi için internet bağlantısı gerekebilir.
+- Ders: Bilgisayar Görmesi
+- Proje: IndustrialAnomalyDetection
+- Öğrenci: Zeynep Koz
+- Öğrenci Numarası: 241001405
+- Öğretim Üyesi: Dr. Öğr. Üyesi Fatma Betül Kara Ardaç
+- Dönem: 2026–2027 Güz

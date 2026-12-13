@@ -1,0 +1,10 @@
+{
+  "models": 4,
+  "image_inferences": 372,
+  "prediction_records": 8184,
+  "summary_records": 88,
+  "eligible_methods": 58,
+  "official_test_used": false,
+  "independent_validation": false,
+  "status": "PASS"
+}

@@ -1,0 +1,28 @@
+{
+  "models": 3,
+  "backbone": "vit_small_patch14_dinov2.lvd142m",
+  "image_size": 252,
+  "anomaly_map_output_size": 256,
+  "patch_grid": 18,
+  "methods_per_model": 22,
+  "inferences": 350,
+  "predictions": 7700,
+  "summaries": 66,
+  "global_score_records": 350,
+  "eligible_methods": 29,
+  "distance_metric": "euclidean",
+  "num_neighbors": 9,
+  "feature_normalization": "none",
+  "feature_pooling": false,
+  "calibration_quantile": 0.95,
+  "quantile_method": "higher",
+  "threshold_comparison": ">",
+  "official_test_used": false,
+  "global_scores_used_for_selection": false,
+  "device": "cuda",
+  "checkpoints": {
+    "candle": "6975ae5817fad33c40a798e08d9937c7b46d8e10f78523b3a67d3ae10769ccd3",
+    "capsules": "95b6bcf743b40a3d10737010752f1c8837b22250ad7ea685bd641ce0301df815",
+    "pcb1": "f760413189badee9f0210921b1a684bf2faf85cf5e5026b3c9df7178c08a9e03"
+  }
+}

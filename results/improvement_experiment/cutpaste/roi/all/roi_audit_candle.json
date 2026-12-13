@@ -1,0 +1,13 @@
+{
+  "mode": "all",
+  "categories": [
+    "candle"
+  ],
+  "image_size": 256,
+  "processed_images": 720,
+  "passed_images": 720,
+  "failed_images": 0,
+  "training_only": true,
+  "official_test_used": false,
+  "model_training_performed": false
+}

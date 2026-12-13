@@ -1,0 +1,17 @@
+{
+  "categories": [
+    "candle",
+    "capsules",
+    "pcb1"
+  ],
+  "models": 3,
+  "methods_per_model": 22,
+  "comparisons": 66,
+  "feature_pooling": true,
+  "official_test_used": false,
+  "checkpoints": {
+    "candle": "72f8501259e36397af83faafae45b51a5705acd4369ea75b09aecdee4eb6df3d",
+    "capsules": "9927783ead81ee4b80be6d89319ae2c2ea4ace51304350577fe5dcd9042da3c5",
+    "pcb1": "a45f8d9ec988870cfb0553f76988cd7581c71fdb6cc6c336ca112b6205f8ad82"
+  }
+}

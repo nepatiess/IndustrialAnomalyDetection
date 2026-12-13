@@ -1,0 +1,1 @@
+model_id,category,configuration,checkpoint_sha256,method,threshold,comparison,calibration_count,normal_check_count,calibration_fpr,normal_check_fpr,pilot_auroc,pilot_ap,pilot_recall,pilot_fpr,pilot_precision,pilot_f1,paired_increase,paired_crossing,tp,fp,fn,tn

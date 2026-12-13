@@ -1,0 +1,21 @@
+{
+  "category": "capsules",
+  "model": "baseline_pooled",
+  "seed": 42,
+  "image_size": 256,
+  "interpolation": "bilinear",
+  "batch_size": 1,
+  "training_images": 433,
+  "candidate_patches": 27712,
+  "memory_bank_size": 2048,
+  "embedding_dimension": 1536,
+  "original_patches_per_image": 64,
+  "augmented_patches_per_image": 0,
+  "feature_pooling": true,
+  "feature_pooler": "AvgPool2d(kernel_size=3, stride=1, padding=1)",
+  "patch_indices_sha256": "e42a8d265fba5b66a7380378693cb6712669d55c1315fac3a21a1eae3da13137",
+  "training_manifest_sha256": "15f280b3101878258385af3442fd90fa4e5e5363e84a468823f60769a7fe3b1f",
+  "training_time_seconds": 12.3974,
+  "peak_gpu_memory_mib": 497.01171875,
+  "bank_exactly_equal_to_reference": false
+}

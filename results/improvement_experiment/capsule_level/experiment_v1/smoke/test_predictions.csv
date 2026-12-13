@@ -1,0 +1,5 @@
+image,label,count,score,prediction,prediction_count_rule
+capsules/Data/Images/Normal/011.JPG,0,20,0.28598833084106445,0,0
+capsules/Data/Images/Normal/013.JPG,0,20,0.26670148968696594,0,0
+capsules/Data/Images/Anomaly/000.JPG,1,20,0.3087707757949829,1,1
+capsules/Data/Images/Anomaly/001.JPG,1,20,0.30312082171440125,1,1

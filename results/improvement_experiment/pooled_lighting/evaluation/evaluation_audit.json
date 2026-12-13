@@ -1,0 +1,42 @@
+{
+  "categories": [
+    "candle",
+    "capsules",
+    "pcb1"
+  ],
+  "models": 3,
+  "scoring_methods": 22,
+  "inferences": 350,
+  "predictions": 7700,
+  "summaries": 66,
+  "comparisons": 66,
+  "factorial_results": 12,
+  "factorial_effects": 27,
+  "eligible_methods": 32,
+  "feature_pooling": true,
+  "seed": 42,
+  "calibration_quantile": 0.95,
+  "quantile_method": "higher",
+  "threshold_comparison": ">",
+  "maximum_normal_check_fpr": 0.1,
+  "maximum_pilot_fpr": 0.0,
+  "checkpoint_verification": "PASS",
+  "baseline_reference_verification": "PASS",
+  "checkpoints": {
+    "candle": {
+      "lighting_sha256": "7a5b6c2aec09a5c961b57551f8f879d9bc8a9bf84dac7eb3db4692135d09a740",
+      "baseline_sha256": "72f8501259e36397af83faafae45b51a5705acd4369ea75b09aecdee4eb6df3d"
+    },
+    "capsules": {
+      "lighting_sha256": "48df8c4459f2c3573d8dc49b636e4f04b8c03261ac409be5b2c164fc22f2eb24",
+      "baseline_sha256": "9927783ead81ee4b80be6d89319ae2c2ea4ace51304350577fe5dcd9042da3c5"
+    },
+    "pcb1": {
+      "lighting_sha256": "5743943877e41f2b6e3803b37a60132fc275ac00467af278726548b505e85a5e",
+      "baseline_sha256": "a45f8d9ec988870cfb0553f76988cd7581c71fdb6cc6c336ca112b6205f8ad82"
+    }
+  },
+  "official_test_used": false,
+  "exploratory": true,
+  "device": "cuda"
+}

@@ -1,0 +1,64 @@
+{
+  "category": "capsules",
+  "model": "lighting_pooled",
+  "backbone": "wide_resnet50_2",
+  "layers": [
+    "layer2",
+    "layer3"
+  ],
+  "seed": 42,
+  "image_size": 256,
+  "interpolation": "bilinear",
+  "batch_size": 1,
+  "num_neighbors": 9,
+  "training_images": 433,
+  "candidate_patches": 27712,
+  "memory_bank_size": 2048,
+  "embedding_dimension": 1536,
+  "patch_grid": 32,
+  "patches_per_image": 64,
+  "original_patches_per_image": 32,
+  "augmented_patches_per_image": 32,
+  "original_candidate_patches": 13856,
+  "augmented_candidate_patches": 13856,
+  "feature_pooling": true,
+  "feature_pooler": "AvgPool2d(kernel_size=3, stride=1, padding=1)",
+  "augmentation_counts": {
+    "brightness_07": 87,
+    "brightness_13": 87,
+    "contrast_08": 87,
+    "contrast_12": 86,
+    "local_shadow": 86
+  },
+  "patch_indices_sha256": "e42a8d265fba5b66a7380378693cb6712669d55c1315fac3a21a1eae3da13137",
+  "training_manifest_sha256": "15f280b3101878258385af3442fd90fa4e5e5363e84a468823f60769a7fe3b1f",
+  "training_time_seconds": 21.8612,
+  "peak_gpu_memory_mib": 498.26220703125,
+  "device": "cuda",
+  "reference_audit": {
+    "original_baseline": {
+      "training_manifest": "MATCH",
+      "patch_sampling_indices": "MATCH",
+      "memory_bank_shape": "MATCH",
+      "checkpoint_sha256": "f6b20d76bfb91e63b5ab902aab61e1d2520d45f8aed6f08725bdeec5379eb46e",
+      "bank_exactly_equal": false
+    },
+    "original_lighting": {
+      "training_manifest": "MATCH",
+      "patch_sampling_indices": "MATCH",
+      "memory_bank_shape": "MATCH",
+      "checkpoint_sha256": "8b17649aff5dc8e513054016a3cf2b87b9b4a230d4a79a301742494a167c6048",
+      "bank_exactly_equal": false
+    },
+    "pooled_baseline": {
+      "training_manifest": "MATCH",
+      "patch_sampling_indices": "MATCH",
+      "memory_bank_shape": "MATCH",
+      "checkpoint_sha256": "9927783ead81ee4b80be6d89319ae2c2ea4ace51304350577fe5dcd9042da3c5",
+      "bank_exactly_equal": false
+    }
+  },
+  "inference_smoke_test": "PASS",
+  "checkpoint_sha256": "48df8c4459f2c3573d8dc49b636e4f04b8c03261ac409be5b2c164fc22f2eb24",
+  "checkpoint_size_mib": 12.00328540802002
+}
