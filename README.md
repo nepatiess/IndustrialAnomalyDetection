@@ -1,4 +1,4 @@
-<img src="(https://raw.githubusercontent.com/nepatiess/IndustrialAnomalyDetection/refs/heads/main/demo/images/Data.png)" >
+<img src="https://github.com/nepatiess/IndustrialAnomalyDetection/blob/main/%C4%B1mages/Data.png?raw=true" >
 
 # IndustrialAnomalyDetection
 
