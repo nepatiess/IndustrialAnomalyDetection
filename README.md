@@ -1,3 +1,5 @@
+<img src="(https://raw.githubusercontent.com/nepatiess/IndustrialAnomalyDetection/refs/heads/main/demo/images/Data.png)" >
+
 # IndustrialAnomalyDetection
 
 Endüstriyel görüntülerde derin öğrenme tabanlı anomali tespiti, kusur lokalizasyonu ve aydınlatma dayanıklılığı analizi.
@@ -295,3 +297,11 @@ Veri kümesi ve model ağırlıkları haricî kaynaklardan sağlanmaktadır.
 - Öğrenci Numarası: 241001405
 - Öğretim Üyesi: Dr. Öğr. Üyesi Fatma Betül Kara Ardaç
 - Dönem: 2026–2027 Güz
+
+## Model Ağırlıkları, Deney Dosyaları ve Demo Videosu
+
+Geliştirilen Streamlit uygulamasının çalıştırılması,
+model tahminleri ve örnek sonuçların yorumlanması
+demo videosunda gösterilmektedir.
+
+- [Model Ağırlıkları ve Deney Dosyaları](https://drive.google.com/drive/folders/11qLWCTluhC1WllZ6wM3ZEOjuJGcsPnOH)
