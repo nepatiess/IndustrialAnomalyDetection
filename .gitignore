@@ -59,3 +59,4 @@ proje_yapisi.txt
 app (*).py
 app_legacy.py
 app_improved.py
+demo/video/*.mp4
